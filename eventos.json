@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-28T07:18:53-06:00",
+  "actualizado": "2026-11-28T12:55:00-06:00",
   "eventos": [
     {
       "categoria": "festival",
@@ -383,9 +383,9 @@
     {
       "fecha": "2026-11-28",
       "fecha_fin": null,
-      "hora": null,
+      "hora": "20:30",
       "hora_fin": null,
-      "nota_horario": "sin hora publicada",
+      "nota_horario": "20:30",
       "titulo": "Festival Los Fundadores – Clausura “Viva Vivaldi”",
       "lugar": "Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla",
       "precio": "sin precio publicado",
