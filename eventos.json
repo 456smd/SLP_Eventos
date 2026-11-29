@@ -1,21 +1,7 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-29T01:04:02-06:00",
+  "actualizado": "2026-11-29T07:19:27-06:00",
   "eventos": [
-    {
-      "categoria": "festival",
-      "fecha": "2026-11-23",
-      "fecha_fin": "2026-11-29",
-      "gratis": true,
-      "hora": null,
-      "hora_fin": null,
-      "id": "2026-11-23-festival-kuitolil-2026",
-      "lugar": "Museo Universitario (MUNI) y Centro Cultural Universitario Bicentenario",
-      "nota_horario": "del 23 al 29 nov, sin hora publicada; Tardeada de Museo sáb 28, 16:00–19:00",
-      "precio": "Gratis",
-      "titulo": "Festival Kuitólil 2026",
-      "url": "https://www.alcantarilla.com.mx/post/festival-kuitólil-acerca-el-teatro-la-música-y-las-artes-a-las-infancias-en-slp"
-    },
     {
       "categoria": "festival",
       "fecha": "2026-11-23",
@@ -59,6 +45,20 @@
       "url": "https://www.rallytakesthetrain.com/christmas-events/navidad-con-ninos-san-luis-potosi"
     },
     {
+      "categoria": "festival",
+      "fecha": "2026-11-23",
+      "fecha_fin": "2026-11-29",
+      "gratis": true,
+      "hora": null,
+      "hora_fin": null,
+      "id": "2026-11-23-festival-kuitolil-2026",
+      "lugar": "Museo Universitario (MUNI) y Centro Cultural Universitario Bicentenario",
+      "nota_horario": "del 23 al 29 nov, sin hora publicada; Tardeada de Museo sáb 28, 16:00–19:00",
+      "precio": "Gratis",
+      "titulo": "Festival Kuitólil 2026",
+      "url": "https://www.alcantarilla.com.mx/post/festival-kuitólil-acerca-el-teatro-la-música-y-las-artes-a-las-infancias-en-slp"
+    },
+    {
       "categoria": "otro",
       "fecha": "2026-11-24",
       "fecha_fin": "2026-11-30",
@@ -99,20 +99,6 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://opslp.mx/invitan-a-vivir-un-recorrido-nocturno-con-linterna-en-el-cossio/"
-    },
-    {
-      "categoria": "música",
-      "fecha": "2026-11-26",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": null,
-      "hora_fin": null,
-      "id": "2026-11-26-antologia-de-ave-maria-orquesta-de-camara-de-jovenes-talentos",
-      "lugar": "Templo de San Agustín",
-      "nota_horario": "sin hora publicada",
-      "precio": "sin precio publicado",
-      "titulo": "Antología de Ave María, Orquesta de Cámara de Jóvenes Talentos",
-      "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/un-festival-de-musica-barroca-la-experiencia-se-vivira-en-distintas-regiones-de-slp/?outputType=amp"
     },
     {
       "id": "2026-11-26-venta-y-exhibicion-del-centro-cultural-municipal-la-merced",
@@ -186,30 +172,16 @@
     },
     {
       "categoria": "música",
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-26",
       "fecha_fin": null,
       "gratis": false,
       "hora": null,
       "hora_fin": null,
-      "id": "2026-11-27-ministriles-a-la-nueva-espana-afecctus-antiquus",
-      "lugar": "Capilla de Aranzazú",
+      "id": "2026-11-26-antologia-de-ave-maria-orquesta-de-camara-de-jovenes-talentos",
+      "lugar": "Templo de San Agustín",
       "nota_horario": "sin hora publicada",
       "precio": "sin precio publicado",
-      "titulo": "Ministriles a la Nueva España, Afecctus Antiquus",
-      "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/un-festival-de-musica-barroca-la-experiencia-se-vivira-en-distintas-regiones-de-slp/?outputType=amp"
-    },
-    {
-      "categoria": "música",
-      "fecha": "2026-11-27",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": null,
-      "hora_fin": null,
-      "id": "2026-11-27-tempus-cualli",
-      "lugar": "Templo de San Francisco",
-      "nota_horario": "sin hora publicada",
-      "precio": "sin precio publicado",
-      "titulo": "Tempus Cualli",
+      "titulo": "Antología de Ave María, Orquesta de Cámara de Jóvenes Talentos",
       "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/un-festival-de-musica-barroca-la-experiencia-se-vivira-en-distintas-regiones-de-slp/?outputType=amp"
     },
     {
@@ -367,32 +339,32 @@
       "url": "https://cultura.slp.gob.mx/eventos/2026/11/23/concierto-jacinto-hipersentimentalismo-tour/"
     },
     {
-      "fecha": "2026-11-28",
-      "fecha_fin": "2026-12-19",
+      "categoria": "música",
+      "fecha": "2026-11-27",
+      "fecha_fin": null,
+      "gratis": false,
       "hora": null,
       "hora_fin": null,
-      "nota_horario": "sábados 28 nov, 5, 12 y 19 dic, sin hora publicada",
-      "titulo": "Farmer's Market The Park SLP",
-      "lugar": "The Park SLP",
+      "id": "2026-11-27-ministriles-a-la-nueva-espana-afecctus-antiquus",
+      "lugar": "Capilla de Aranzazú",
+      "nota_horario": "sin hora publicada",
       "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "bazar",
-      "url": "https://www.origenmarket.mx/marketplace/seasons?city=slp",
-      "id": "2026-11-28-farmer-s-market-the-park-slp"
+      "titulo": "Ministriles a la Nueva España, Afecctus Antiquus",
+      "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/un-festival-de-musica-barroca-la-experiencia-se-vivira-en-distintas-regiones-de-slp/?outputType=amp"
     },
     {
-      "fecha": "2026-11-28",
-      "fecha_fin": null,
-      "hora": "20:30",
-      "hora_fin": null,
-      "nota_horario": "20:30",
-      "titulo": "Festival Los Fundadores – Clausura “Viva Vivaldi”",
-      "lugar": "Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla",
-      "precio": "sin precio publicado",
-      "gratis": false,
       "categoria": "música",
-      "url": "https://planoinformativo.com/1184802/slp-ofrece-actividades-culturales-deportivas-y-recreativas",
-      "id": "2026-11-28-festival-los-fundadores-clausura-viva-vivaldi"
+      "fecha": "2026-11-27",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": null,
+      "hora_fin": null,
+      "id": "2026-11-27-tempus-cualli",
+      "lugar": "Templo de San Francisco",
+      "nota_horario": "sin hora publicada",
+      "precio": "sin precio publicado",
+      "titulo": "Tempus Cualli",
+      "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/un-festival-de-musica-barroca-la-experiencia-se-vivira-en-distintas-regiones-de-slp/?outputType=amp"
     },
     {
       "categoria": "otro",
@@ -521,6 +493,20 @@
       "url": "https://planoinformativo.com/1183864/museo-del-ferrocarril-presentara-la-obra-la-posadera"
     },
     {
+      "fecha": "2026-11-28",
+      "fecha_fin": null,
+      "hora": "20:30",
+      "hora_fin": null,
+      "nota_horario": "20:30",
+      "titulo": "Festival Los Fundadores – Clausura “Viva Vivaldi”",
+      "lugar": "Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://planoinformativo.com/1184802/slp-ofrece-actividades-culturales-deportivas-y-recreativas",
+      "id": "2026-11-28-festival-los-fundadores-clausura-viva-vivaldi"
+    },
+    {
       "categoria": "música",
       "fecha": "2026-11-28",
       "fecha_fin": null,
@@ -533,6 +519,48 @@
       "precio": "sin precio publicado",
       "titulo": "Edición Especial en el Palenque de la FENAPO",
       "url": "https://www.sanluisway.com/es/events/music"
+    },
+    {
+      "fecha": "2026-11-28",
+      "fecha_fin": "2026-12-19",
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sábados 28 nov, 5, 12 y 19 dic, sin hora publicada",
+      "titulo": "Farmer's Market The Park SLP",
+      "lugar": "The Park SLP",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "bazar",
+      "url": "https://www.origenmarket.mx/marketplace/seasons?city=slp",
+      "id": "2026-11-28-farmer-s-market-the-park-slp"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": "08:00",
+      "hora_fin": null,
+      "id": "2026-11-29-carrera-atletica-de-el-sol-de-san-luis",
+      "lugar": "Centro Histórico, salida y meta frente a las oficinas de El Sol, Av. Universidad",
+      "nota_horario": "08:00, 3K y 10K + carreras infantiles",
+      "precio": "$400 ($350 con la app OEM Noticias)",
+      "titulo": "7.ª Carrera Atlética de El Sol de San Luis",
+      "url": "https://www.sanluisway.com/es/sports/el-sol-race-2026"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": "08:00",
+      "hora_fin": null,
+      "id": "2026-11-29-misa-y-caminata-dia-internacional-de-las-personas-con-discapacidad",
+      "lugar": "Iglesia y Jardín de Tequis → Plaza de la Democracia",
+      "nota_horario": "misa 08:00, caminata desde Tequis",
+      "precio": "sin precio publicado",
+      "titulo": "Misa y caminata, Día Internacional de las Personas con Discapacidad",
+      "url": "https://congresosanluis.gob.mx/content/actividades-por-el-d%C3%ADa-internacional-de-las-personas-con-discapacidad"
     },
     {
       "categoria": "bazar",
@@ -567,6 +595,20 @@
       "fecha": "2026-11-29",
       "fecha_fin": null,
       "gratis": false,
+      "hora": "12:00",
+      "hora_fin": null,
+      "id": "2026-11-29-navidad-queretana",
+      "lugar": "Teatro IMSS San Luis Potosí",
+      "nota_horario": "12:00",
+      "precio": "$15",
+      "titulo": "Navidad Queretana",
+      "url": "https://cultivarte.mx/navidad-queretana-llegara-al-teatro-imss/"
+    },
+    {
+      "categoria": "teatro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
       "hora": "18:00",
       "hora_fin": null,
       "id": "2026-11-29-escena-inclusiva-jornada-dia-internacional-de-las-personas-con-discapacidad",
@@ -575,6 +617,20 @@
       "precio": "sin precio publicado",
       "titulo": "Escena Inclusiva, jornada Día Internacional de las Personas con Discapacidad",
       "url": "https://ruedadigital.com.mx/2026/11/20/anuncian-en-san-luis-potosi-jornada-de-actividades-por-el-dia-internacional-de-las-personas-con-discapacidad/"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": true,
+      "hora": "20:00",
+      "hora_fin": null,
+      "id": "2026-11-29-iluminacion-de-la-temporada-navidena",
+      "lugar": "Plaza de Armas, Centro Histórico",
+      "nota_horario": "20:00, inauguración oficial de la temporada",
+      "precio": "Gratis",
+      "titulo": "Iluminación de la temporada navideña",
+      "url": "https://www.sanluisway.com/es/events/traditional/christmas-season-lighting-at-plaza-de-armas-b6e23b56"
     },
     {
       "categoria": "música",
@@ -591,6 +647,34 @@
       "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/estos-son-los-artistas-que-se-presentaran-en-san-luis-potosi-en-noviembre-y-diciembre/?outputType=amp"
     },
     {
+      "id": "2026-11-29-mercadito-meson-4ta-edicion",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Mercadito Mesón 4ta edición",
+      "lugar": "Mesón, Calzada de Guadalupe 323",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "bazar",
+      "url": "https://happeningnext.com/san+luis+potos%c3%ad"
+    },
+    {
+      "id": "2026-11-29-mercadito-navideno-del-museo-nacional-de-la-mascara",
+      "fecha": "2026-11-29",
+      "fecha_fin": "2027-01-06",
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "del 29 nov al 6 ene, sin hora publicada",
+      "titulo": "Mercadito Navideño del Museo Nacional de la Máscara",
+      "lugar": "Museo Nacional de la Máscara",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "bazar",
+      "url": "https://potosinoticias.com/2026/11/25/museo-de-la-mascara-invita-a-su-mercadito-navideno/"
+    },
+    {
       "categoria": "música",
       "fecha": "2026-11-30",
       "fecha_fin": null,
@@ -603,20 +687,6 @@
       "precio": "sin precio publicado",
       "titulo": "Pimpinela — “Leyendas” Tour",
       "url": "https://www.sanluisway.com/es/events/music"
-    },
-    {
-      "id": "2026-12-01-encendido-navidad-verde",
-      "fecha": "2026-12-01",
-      "fecha_fin": null,
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "Encendido Navidad Verde",
-      "lugar": "Plaza de Fundadores",
-      "precio": "Gratis",
-      "gratis": true,
-      "categoria": "otro",
-      "url": "https://www.sanluisway.com/es/events/christmas-2026"
     },
     {
       "categoria": "otro",
@@ -633,6 +703,20 @@
       "url": "https://cultura.slp.gob.mx/eventos/2026/11/18/belenes-del-mundo/"
     },
     {
+      "id": "2026-12-01-encendido-navidad-verde",
+      "fecha": "2026-12-01",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Encendido Navidad Verde",
+      "lugar": "Plaza de Fundadores",
+      "precio": "Gratis",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://www.sanluisway.com/es/events/christmas-2026"
+    },
+    {
       "id": "2026-12-02-voces-y-miradas-la-resistencia-del-arte",
       "fecha": "2026-12-02",
       "fecha_fin": null,
@@ -647,6 +731,20 @@
       "url": "https://cultura.slp.gob.mx/noticias/2026/11/20/ceart-san-luis-contin%C3%BAa-con-el-ciclo-de-charlas-voces-y-miradas-11763/"
     },
     {
+      "id": "2026-12-02-la-vendedora-de-fosforos-unidanza-contemporanea",
+      "fecha": "2026-12-02",
+      "fecha_fin": null,
+      "hora": "18:00",
+      "hora_fin": null,
+      "nota_horario": "18:00",
+      "titulo": "La vendedora de fósforos — Unidanza Contemporánea",
+      "lugar": "Centro Cultural Universitario Bicentenario",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "teatro",
+      "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
+    },
+    {
       "id": "2026-12-02-el-perra-madre-tour-profugas-del-dif",
       "fecha": "2026-12-02",
       "fecha_fin": null,
@@ -655,24 +753,10 @@
       "nota_horario": "20:30",
       "titulo": "El Perra Madre Tour — Prófugas del DIF",
       "lugar": "Teatro de la Paz",
-      "precio": "Desde $400",
+      "precio": "$400–$700",
       "gratis": false,
       "categoria": "teatro",
       "url": "https://quetalvirtual.com/guia-quetal-2025.php?id=8"
-    },
-    {
-      "categoria": "bazar",
-      "fecha": "2026-12-03",
-      "fecha_fin": "2026-12-06",
-      "gratis": false,
-      "hora": null,
-      "hora_fin": null,
-      "id": "2026-12-03-bazar-navideno",
-      "lugar": "Zenón Fernández 908",
-      "nota_horario": "del 3 al 6 dic, sin hora publicada",
-      "precio": "sin precio publicado",
-      "titulo": "Bazar Navideño",
-      "url": "https://www.facebook.com/groups/692300341125285/permalink/3003036800051616/"
     },
     {
       "categoria": "otro",
@@ -703,32 +787,18 @@
       "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/vive-la-magia-de-la-fantasia-con-el-cascanueces-en-slp-a-cargo-del-royal-ukrainian-ballet/?outputType=amp"
     },
     {
-      "id": "2026-12-04-rxnde-akozta-presentacion-del-album-noesis",
-      "fecha": "2026-12-04",
-      "fecha_fin": null,
+      "categoria": "bazar",
+      "fecha": "2026-12-03",
+      "fecha_fin": "2026-12-06",
+      "gratis": false,
       "hora": null,
       "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "RXNDE AKOZTA — presentación del álbum NOESIS",
-      "lugar": "Joker Cervecería",
+      "id": "2026-12-03-bazar-navideno",
+      "lugar": "Zenón Fernández 908",
+      "nota_horario": "del 3 al 6 dic, sin hora publicada",
       "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "música",
-      "url": "https://www.instagram.com/reel/DgHD9KuO7VF/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "fecha_fin": null,
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "Alita y Meñike en Circo de las Amazonas",
-      "lugar": "Plaza Tangamanga (Circo de las Amazonas)",
-      "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "otro",
-      "url": "https://quetalvirtual.com/guia-quetal",
-      "id": "2026-12-04-alita-y-menike-en-circo-de-las-amazonas"
+      "titulo": "Bazar Navideño",
+      "url": "https://www.facebook.com/groups/692300341125285/permalink/3003036800051616/"
     },
     {
       "categoria": "teatro",
@@ -759,6 +829,20 @@
       "url": "https://boletomovil.com/evento/lara-campos-en-slp-2026-11-20"
     },
     {
+      "id": "2026-12-04-festival-de-coros-navidenos-4a-edicion",
+      "fecha": "2026-12-04",
+      "fecha_fin": null,
+      "hora": "19:00",
+      "hora_fin": null,
+      "nota_horario": "19:00",
+      "titulo": "Festival de Coros Navideños (4ª edición)",
+      "lugar": "Teatro del Centro de Difusión Cultural del IPBA \"Raúl Gamboa\"",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
+    },
+    {
       "categoria": "teatro",
       "fecha": "2026-12-04",
       "fecha_fin": null,
@@ -771,6 +855,20 @@
       "precio": "Con boleto (Big Deal Tickets)",
       "titulo": "El Cascanueces — Ballet Ruso Mary El",
       "url": "https://www.rallytakesthetrain.com/christmas-events/el-cascanueces-del-ballet-ruso-mary-el-en-san-luis-potosi-mx"
+    },
+    {
+      "id": "2026-12-04-latidos-de-mexico-grupo-hunac-ceel-y-abu-hernandez",
+      "fecha": "2026-12-04",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Latidos de México — Grupo Hunac-Ceel y Abu Hernández",
+      "lugar": "Explanada del Museo Federico Silva",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
     },
     {
       "id": "2026-12-04-musica-para-iluminar-el-patio",
@@ -787,6 +885,20 @@
       "url": "https://www.instagram.com/p/DgGP1UVGsPy/"
     },
     {
+      "id": "2026-12-04-cyberfunk-y-oo4",
+      "fecha": "2026-12-04",
+      "fecha_fin": null,
+      "hora": "21:00",
+      "hora_fin": "23:00",
+      "nota_horario": "21:00–23:00",
+      "titulo": "CyberFunk[Y] OO4",
+      "lugar": "AURA @ Hotel Casa Irene",
+      "precio": "$150",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://notelimites.com/eventos/cyberfunk-y-oo4-boletia-cyberfunk-y--1205"
+    },
+    {
       "id": "2026-12-04-ricardo-o-farrill",
       "fecha": "2026-12-04",
       "fecha_fin": null,
@@ -801,46 +913,32 @@
       "url": "https://www.ticketmania.mx/events/ricardo-o-farrill-en-slp"
     },
     {
-      "id": "2026-12-05-gran-desfile-navideno",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-04",
       "fecha_fin": null,
       "hora": null,
       "hora_fin": null,
       "nota_horario": "sin hora publicada",
-      "titulo": "Gran Desfile Navideño",
-      "lugar": "Calles del Centro Histórico",
-      "precio": "Gratis",
-      "gratis": true,
-      "categoria": "otro",
-      "url": "https://www.sanluisway.com/es/events/christmas-2026"
-    },
-    {
-      "categoria": "otro",
-      "fecha": "2026-12-05",
-      "fecha_fin": "2026-12-06",
-      "gratis": false,
-      "hora": null,
-      "hora_fin": null,
-      "id": "2026-12-05-gran-fondo-new-york-slp-2026",
-      "lugar": "Plaza del Carmen, Centro Histórico",
-      "nota_horario": "carrera dom 6, 6:30; GFNY Kids sáb 5, 8:00",
-      "precio": "inscripción con costo, precio sin publicar",
-      "titulo": "Gran Fondo New York SLP 2026",
-      "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
-    },
-    {
-      "fecha": "2026-12-05",
-      "fecha_fin": null,
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "Aztec Warrior Championship – MMA y boxeo",
-      "lugar": "Av. Ricardo B. Anaya 1934",
+      "titulo": "Alita y Meñike en Circo de las Amazonas",
+      "lugar": "Plaza Tangamanga (Circo de las Amazonas)",
       "precio": "sin precio publicado",
       "gratis": false,
       "categoria": "otro",
-      "url": "https://diariopotosi.com/522327-2/",
-      "id": "2026-12-05-aztec-warrior-championship-mma-y-boxeo"
+      "url": "https://quetalvirtual.com/guia-quetal",
+      "id": "2026-12-04-alita-y-menike-en-circo-de-las-amazonas"
+    },
+    {
+      "id": "2026-12-04-rxnde-akozta-presentacion-del-album-noesis",
+      "fecha": "2026-12-04",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "RXNDE AKOZTA — presentación del álbum NOESIS",
+      "lugar": "Joker Cervecería",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.instagram.com/reel/DgHD9KuO7VF/"
     },
     {
       "id": "2026-12-05-gfny-kids",
@@ -869,6 +967,20 @@
       "gratis": false,
       "categoria": "bazar",
       "url": "https://www.instagram.com/p/DgGPq8tz8-9/"
+    },
+    {
+      "id": "2026-12-05-art-and-wine-en-el-museo-francisco-cossio",
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": "16:00",
+      "hora_fin": null,
+      "nota_horario": "16:00",
+      "titulo": "Art&Wine en el Museo Francisco Cossío",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
     },
     {
       "categoria": "música",
@@ -913,6 +1025,20 @@
       "url": "https://www.instagram.com/p/Df1Ovi0oCRw/"
     },
     {
+      "id": "2026-12-05-sonidos-ancestrales-y-fusion-en-concierto",
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Sonidos Ancestrales y Fusión en Concierto",
+      "lugar": "El Alebrije Fondues y Música",
+      "precio": "$100",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://pulsoslp.com.mx/amp/cultura/conciertos-de-ramiro-ramirez-duarte-en-san-luis-potosi/2112480"
+    },
+    {
       "id": "2026-12-05-tempus-christmas-concert",
       "fecha": "2026-12-05",
       "fecha_fin": null,
@@ -955,6 +1081,62 @@
       "url": "https://www.showticket.com.mx/ListingPage.asp?lpid=108"
     },
     {
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Aztec Warrior Championship – MMA y boxeo",
+      "lugar": "Av. Ricardo B. Anaya 1934",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://diariopotosi.com/522327-2/",
+      "id": "2026-12-05-aztec-warrior-championship-mma-y-boxeo"
+    },
+    {
+      "id": "2026-12-05-gran-desfile-navideno",
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Gran Desfile Navideño",
+      "lugar": "Calles del Centro Histórico",
+      "precio": "Gratis",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://www.sanluisway.com/es/events/christmas-2026"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-12-05",
+      "fecha_fin": "2026-12-06",
+      "gratis": false,
+      "hora": null,
+      "hora_fin": null,
+      "id": "2026-12-05-gran-fondo-new-york-slp-2026",
+      "lugar": "Plaza del Carmen, Centro Histórico",
+      "nota_horario": "carrera dom 6, 6:30; GFNY Kids sáb 5, 8:00",
+      "precio": "inscripción con costo, precio sin publicar",
+      "titulo": "Gran Fondo New York SLP 2026",
+      "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
+    },
+    {
+      "id": "2026-12-05-homenaje-sinfonico-a-the-beatles",
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Homenaje sinfónico a The Beatles",
+      "lugar": "Teatro de la Paz",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://pulsoslp.com.mx/amp/camerino/conciertos-diciembre-san-luis-potosi-2023-programacion-completa/2112468"
+    },
+    {
       "categoria": "otro",
       "fecha": "2026-12-06",
       "fecha_fin": null,
@@ -981,6 +1163,20 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://www.eventbrite.com/d/mexico--soledad-de-graciano-s%C3%A1nchez/eventos-san-luis-potos%C3%AD/"
+    },
+    {
+      "id": "2026-12-06-sonidos-ancestrales-y-fusion-en-concierto-museo-francisco-cossio",
+      "fecha": "2026-12-06",
+      "fecha_fin": null,
+      "hora": "12:00",
+      "hora_fin": null,
+      "nota_horario": "12:00",
+      "titulo": "Sonidos Ancestrales y Fusión en Concierto — Museo Francisco Cossío",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "$150",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://pulsoslp.com.mx/amp/cultura/conciertos-de-ramiro-ramirez-duarte-en-san-luis-potosi/2112480"
     },
     {
       "id": "2026-12-06-orquesta-sinfonica-muvi-en-el-teatro-de-la-paz",
@@ -1020,7 +1216,7 @@
       "id": "2026-12-07-ricardo-arjona-lo-que-el-seco-no-dijo-tour",
       "lugar": "Arena Potosí",
       "nota_horario": "21:00",
-      "precio": "Desde $850",
+      "precio": "Desde $1,610",
       "titulo": "Ricardo Arjona — Lo Que el Seco No Dijo Tour",
       "url": "https://mgnoticias.mx/falta-poco-para-ricardo-arjona-en-san-luis-potosi/"
     },
@@ -1053,20 +1249,6 @@
       "url": "https://www.instagram.com/p/DgGQv0wmtxD/"
     },
     {
-      "id": "2026-12-11-forever-michael-tributo-a-michael-jackson",
-      "fecha": "2026-12-11",
-      "fecha_fin": null,
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "Forever Michael – Tributo a Michael Jackson",
-      "lugar": "Foro Sombra",
-      "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "música",
-      "url": "https://www.sanluisway.com/es/events/music"
-    },
-    {
       "categoria": "otro",
       "fecha": "2026-12-11",
       "fecha_fin": "2026-12-12",
@@ -1095,6 +1277,20 @@
       "url": "https://opslp.mx/diciembre-sonoro-ofrecera-conciertos-en-el-museo-del-virreinato/"
     },
     {
+      "id": "2026-12-11-forever-michael-tributo-a-michael-jackson",
+      "fecha": "2026-12-11",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Forever Michael – Tributo a Michael Jackson",
+      "lugar": "Foro Sombra",
+      "precio": "$450 + cargos",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.sanluisway.com/es/events/music"
+    },
+    {
       "categoria": "música",
       "fecha": "2026-12-11",
       "fecha_fin": null,
@@ -1107,34 +1303,6 @@
       "precio": "desde $250",
       "titulo": "Yakísimos — El Yaki y El Mimoso",
       "url": "https://www.weekendmx.com/blog/yakisimos-llega-a-san-luis-potosi-el-yaki-y-el-mimoso-preparan-una-noche-de-banda-y-sentimiento"
-    },
-    {
-      "id": "2026-12-12-ceci-torres-dj-set",
-      "fecha": "2026-12-12",
-      "fecha_fin": null,
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "sin hora publicada",
-      "titulo": "Ceci Torres — DJ Set",
-      "lugar": "Aura, Francisco I Madero 466, Zona Centro",
-      "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "música",
-      "url": "https://www.instagram.com/p/DgBW1A4IuCI/"
-    },
-    {
-      "id": "2026-12-12-ecom-expocomic-san-luis-potosi-2026",
-      "fecha": "2026-12-12",
-      "fecha_fin": "2026-12-13",
-      "hora": null,
-      "hora_fin": null,
-      "nota_horario": "del 12 dic al 13 dic, sin hora publicada",
-      "titulo": "ECOM EXPOCOMIC San Luis Potosí 2026",
-      "lugar": "Centro de Negocios Potosí",
-      "precio": "$180",
-      "gratis": false,
-      "categoria": "otro",
-      "url": "https://www.instagram.com/p/Df-drYuB9G3/"
     },
     {
       "id": "2026-12-12-carrera-rosa-guadalupana",
@@ -1174,9 +1342,65 @@
       "id": "2026-12-12-carlos-cuevas-el-rey-del-bolero",
       "lugar": "Cineteca Alameda",
       "nota_horario": "20:00",
-      "precio": "sin precio publicado",
+      "precio": "$550–$850",
       "titulo": "Carlos Cuevas — El Rey del Bolero",
       "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/estos-son-los-artistas-que-se-presentaran-en-san-luis-potosi-en-noviembre-y-diciembre/?outputType=amp"
+    },
+    {
+      "id": "2026-12-12-original-juan-reflejos-tour",
+      "fecha": "2026-12-12",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Original Juan — Reflejos Tour",
+      "lugar": "Estación Wadley",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://goallconcerts.com/es/evento/costa-de-ambar-san-luis-potosi-2026-11-15"
+    },
+    {
+      "id": "2026-12-12-aquihayaquihay",
+      "fecha": "2026-12-12",
+      "fecha_fin": null,
+      "hora": "21:00",
+      "hora_fin": null,
+      "nota_horario": "21:00",
+      "titulo": "AQUIHAYAQUIHAY",
+      "lugar": "Foro Paruno",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.bandsintown.com/es/c/san-luis-potosi-mexico"
+    },
+    {
+      "id": "2026-12-12-ceci-torres-dj-set",
+      "fecha": "2026-12-12",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Ceci Torres — DJ Set",
+      "lugar": "Aura, Francisco I Madero 466, Zona Centro",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.instagram.com/p/DgBW1A4IuCI/"
+    },
+    {
+      "id": "2026-12-12-ecom-expocomic-san-luis-potosi-2026",
+      "fecha": "2026-12-12",
+      "fecha_fin": "2026-12-13",
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "del 12 dic al 13 dic, sin hora publicada",
+      "titulo": "ECOM EXPOCOMIC San Luis Potosí 2026",
+      "lugar": "Centro de Negocios Potosí",
+      "precio": "$180",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://www.instagram.com/p/Df-drYuB9G3/"
     },
     {
       "id": "2026-12-13-carrera-paso-rosa-2026",
@@ -1243,7 +1467,7 @@
       "nota_horario": "del 16 al 22 dic, sin hora publicada",
       "titulo": "Villa Navideña del Museo Francisco Cossío",
       "lugar": "Museo Francisco Cossío",
-      "precio": "sin precio publicado",
+      "precio": "$20",
       "gratis": false,
       "categoria": "otro",
       "url": "https://cultivarte.mx/la-villa-navidena-llega-al-museo-francisco-cossio/"
@@ -1319,6 +1543,34 @@
       "id": "2026-12-19-una-navidad-electronica-expreso-a-la-musica-electronica-festival-3"
     },
     {
+      "id": "2026-12-20-segunda-carrera-atletica-policial-2026",
+      "fecha": "2026-12-20",
+      "fecha_fin": null,
+      "hora": "07:30",
+      "hora_fin": null,
+      "nota_horario": "07:30",
+      "titulo": "Segunda Carrera Atlética Policial 2026",
+      "lugar": "Comandancia Central, Insurgentes 300, Centro Histórico",
+      "precio": "$250 (policías: donativo de un juguete no bélico)",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://planoinformativo.com/1184280/convocan-a-participar-en-la-segunda-carrera-atletica-policial-2026"
+    },
+    {
+      "id": "2026-12-20-santa-carrera-2026",
+      "fecha": "2026-12-20",
+      "fecha_fin": null,
+      "hora": "19:00",
+      "hora_fin": null,
+      "nota_horario": "19:00",
+      "titulo": "Santa Carrera 2026",
+      "lugar": "Parque de Morales (salida) – Plaza de Armas (meta)",
+      "precio": "Gratis",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://sanluis.globalmedia.mx/articles/inician_los_registros_para_la_santa_carrera_2026"
+    },
+    {
       "categoria": "música",
       "fecha": "2027-01-24",
       "fecha_fin": null,
@@ -1387,62 +1639,6 @@
       "precio": "sin precio publicado",
       "titulo": "Luis Ángel “El Flaco” y Saúl “El Jaguar”",
       "url": "https://escenariosnoticias.com.mx/anuncian-concierto-de-luis-angel-el-flaco-y-saul-el-jaguar-en-san-luis-potosi/"
-    },
-    {
-      "categoria": "otro",
-      "fecha": "2026-11-29",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": "08:00",
-      "hora_fin": null,
-      "id": "2026-11-29-carrera-atletica-de-el-sol-de-san-luis",
-      "lugar": "Centro Histórico, salida y meta frente a las oficinas de El Sol, Av. Universidad",
-      "nota_horario": "08:00, 3K y 10K + carreras infantiles",
-      "precio": "$400 ($350 con la app OEM Noticias)",
-      "titulo": "7.ª Carrera Atlética de El Sol de San Luis",
-      "url": "https://www.sanluisway.com/es/sports/el-sol-race-2026"
-    },
-    {
-      "categoria": "otro",
-      "fecha": "2026-11-29",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": "08:00",
-      "hora_fin": null,
-      "id": "2026-11-29-misa-y-caminata-dia-internacional-de-las-personas-con-discapacidad",
-      "lugar": "Iglesia y Jardín de Tequis → Plaza de la Democracia",
-      "nota_horario": "misa 08:00, caminata desde Tequis",
-      "precio": "sin precio publicado",
-      "titulo": "Misa y caminata, Día Internacional de las Personas con Discapacidad",
-      "url": "https://congresosanluis.gob.mx/content/actividades-por-el-d%C3%ADa-internacional-de-las-personas-con-discapacidad"
-    },
-    {
-      "categoria": "teatro",
-      "fecha": "2026-11-29",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": "12:00",
-      "hora_fin": null,
-      "id": "2026-11-29-navidad-queretana",
-      "lugar": "Teatro IMSS San Luis Potosí",
-      "nota_horario": "12:00",
-      "precio": "$15",
-      "titulo": "Navidad Queretana",
-      "url": "https://cultivarte.mx/navidad-queretana-llegara-al-teatro-imss/"
-    },
-    {
-      "categoria": "otro",
-      "fecha": "2026-11-29",
-      "fecha_fin": null,
-      "gratis": true,
-      "hora": "20:00",
-      "hora_fin": null,
-      "id": "2026-11-29-iluminacion-de-la-temporada-navidena",
-      "lugar": "Plaza de Armas, Centro Histórico",
-      "nota_horario": "20:00, inauguración oficial de la temporada",
-      "precio": "Gratis",
-      "titulo": "Iluminación de la temporada navideña",
-      "url": "https://www.sanluisway.com/es/events/traditional/christmas-season-lighting-at-plaza-de-armas-b6e23b56"
     }
   ]
 }
