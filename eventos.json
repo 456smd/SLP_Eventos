@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-28T12:55:00-06:00",
+  "actualizado": "2026-11-29T01:04:02-06:00",
   "eventos": [
     {
       "categoria": "festival",
@@ -1387,6 +1387,62 @@
       "precio": "sin precio publicado",
       "titulo": "Luis Ángel “El Flaco” y Saúl “El Jaguar”",
       "url": "https://escenariosnoticias.com.mx/anuncian-concierto-de-luis-angel-el-flaco-y-saul-el-jaguar-en-san-luis-potosi/"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": "08:00",
+      "hora_fin": null,
+      "id": "2026-11-29-carrera-atletica-de-el-sol-de-san-luis",
+      "lugar": "Centro Histórico, salida y meta frente a las oficinas de El Sol, Av. Universidad",
+      "nota_horario": "08:00, 3K y 10K + carreras infantiles",
+      "precio": "$400 ($350 con la app OEM Noticias)",
+      "titulo": "7.ª Carrera Atlética de El Sol de San Luis",
+      "url": "https://www.sanluisway.com/es/sports/el-sol-race-2026"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": "08:00",
+      "hora_fin": null,
+      "id": "2026-11-29-misa-y-caminata-dia-internacional-de-las-personas-con-discapacidad",
+      "lugar": "Iglesia y Jardín de Tequis → Plaza de la Democracia",
+      "nota_horario": "misa 08:00, caminata desde Tequis",
+      "precio": "sin precio publicado",
+      "titulo": "Misa y caminata, Día Internacional de las Personas con Discapacidad",
+      "url": "https://congresosanluis.gob.mx/content/actividades-por-el-d%C3%ADa-internacional-de-las-personas-con-discapacidad"
+    },
+    {
+      "categoria": "teatro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": false,
+      "hora": "12:00",
+      "hora_fin": null,
+      "id": "2026-11-29-navidad-queretana",
+      "lugar": "Teatro IMSS San Luis Potosí",
+      "nota_horario": "12:00",
+      "precio": "$15",
+      "titulo": "Navidad Queretana",
+      "url": "https://cultivarte.mx/navidad-queretana-llegara-al-teatro-imss/"
+    },
+    {
+      "categoria": "otro",
+      "fecha": "2026-11-29",
+      "fecha_fin": null,
+      "gratis": true,
+      "hora": "20:00",
+      "hora_fin": null,
+      "id": "2026-11-29-iluminacion-de-la-temporada-navidena",
+      "lugar": "Plaza de Armas, Centro Histórico",
+      "nota_horario": "20:00, inauguración oficial de la temporada",
+      "precio": "Gratis",
+      "titulo": "Iluminación de la temporada navideña",
+      "url": "https://www.sanluisway.com/es/events/traditional/christmas-season-lighting-at-plaza-de-armas-b6e23b56"
     }
   ]
 }
