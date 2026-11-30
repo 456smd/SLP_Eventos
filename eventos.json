@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-29T07:19:27-06:00",
+  "actualizado": "2026-11-30T07:20:55-06:00",
   "eventos": [
     {
       "categoria": "festival",
@@ -689,12 +689,26 @@
       "url": "https://www.sanluisway.com/es/events/music"
     },
     {
+      "id": "2026-12-01-venta-itinerante-integrarte",
+      "fecha": "2026-12-01",
+      "fecha_fin": null,
+      "hora": "09:00",
+      "hora_fin": "14:00",
+      "nota_horario": "09:00–14:00",
+      "titulo": "Venta itinerante Integrarte",
+      "lugar": "Instituto Potosino de Bellas Artes (IPBA)",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "bazar",
+      "url": "https://villatv.mx/sspc-invita-a-conocer-y-adquirir-artesanias-elaboradas-en-centros-penitenciarios/"
+    },
+    {
       "categoria": "otro",
       "fecha": "2026-12-01",
       "fecha_fin": "2026-12-31",
       "gratis": false,
       "hora": "10:00",
-      "hora_fin": null,
+      "hora_fin": "20:00",
       "id": "2026-12-01-belenes-del-mundo-exposicion",
       "lugar": "Museo Nacional de la Máscara",
       "nota_horario": "del 1 al 31 dic, 10:00",
@@ -725,7 +739,7 @@
       "nota_horario": "17:00",
       "titulo": "Voces y Miradas: La resistencia del arte",
       "lugar": "Teleaula del CEART San Luis",
-      "precio": "Entrada libre",
+      "precio": "Gratis",
       "gratis": true,
       "categoria": "otro",
       "url": "https://cultura.slp.gob.mx/noticias/2026/11/20/ceart-san-luis-contin%C3%BAa-con-el-ciclo-de-charlas-voces-y-miradas-11763/"
@@ -739,8 +753,8 @@
       "nota_horario": "18:00",
       "titulo": "La vendedora de fósforos — Unidanza Contemporánea",
       "lugar": "Centro Cultural Universitario Bicentenario",
-      "precio": "sin precio publicado",
-      "gratis": false,
+      "precio": "Gratis",
+      "gratis": true,
       "categoria": "teatro",
       "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
     },
@@ -813,6 +827,20 @@
       "precio": "$15",
       "titulo": "Navidad Queretana",
       "url": "https://www.facebook.com/IMSSDELEGACIONSLP/posts/pfbid0wqdn6G11jzSrSSRcmsZFe5soroVASh38PobJG4ZwGoMjSjWdBwgC1czGkxJGTY75l"
+    },
+    {
+      "id": "2026-12-04-conferencia-garantias-no-repeticion-responsabilidad-institucional",
+      "fecha": "2026-12-04",
+      "fecha_fin": null,
+      "hora": "12:00",
+      "hora_fin": null,
+      "nota_horario": "12:00",
+      "titulo": "Conferencia: Garantías de no repetición y responsabilidad institucional",
+      "lugar": "Museo Laberinto de las Ciencias y las Artes",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://semujeres.slp.gob.mx/eventos/2026/11/19/semujeres-anuncia-conferencias-con-especialistas-para-prevenir-la-violencia-contra-las-mujeres-2462/"
     },
     {
       "categoria": "otro",
@@ -1159,7 +1187,7 @@
       "nota_horario": "09:00",
       "titulo": "Seminario de Kendo en San Luis Potosí con Carlos Flores",
       "lugar": "Resistance Fitness Center",
-      "precio": "sin precio publicado",
+      "precio": "$541–$1,676",
       "gratis": false,
       "categoria": "otro",
       "url": "https://www.eventbrite.com/d/mexico--soledad-de-graciano-s%C3%A1nchez/eventos-san-luis-potos%C3%AD/"
@@ -1216,7 +1244,7 @@
       "id": "2026-12-07-ricardo-arjona-lo-que-el-seco-no-dijo-tour",
       "lugar": "Arena Potosí",
       "nota_horario": "21:00",
-      "precio": "Desde $1,610",
+      "precio": "$600–$3,500",
       "titulo": "Ricardo Arjona — Lo Que el Seco No Dijo Tour",
       "url": "https://mgnoticias.mx/falta-poco-para-ricardo-arjona-en-san-luis-potosi/"
     },
@@ -1229,7 +1257,7 @@
       "nota_horario": "19:30",
       "titulo": "Synthese Quartet (Diciembre Sonoro)",
       "lugar": "El Atrio, Centro Cultural del Museo del Virreinato",
-      "precio": "Entrada libre",
+      "precio": "Gratis",
       "gratis": true,
       "categoria": "música",
       "url": "https://opslp.mx/diciembre-sonoro-ofrecera-conciertos-en-el-museo-del-virreinato/"
@@ -1440,7 +1468,7 @@
       "id": "2026-12-13-mi-market-san-luis",
       "lugar": "Zona Velaria de la FENAPO",
       "nota_horario": "10:00–18:00",
-      "precio": "Entrada libre",
+      "precio": "Gratis",
       "titulo": "Mi Market San Luis: Vive la Magia de la Navidad",
       "url": "https://elheraldoslp.com.mx/new/2026/11/22/fenapo-abrira-sus-instalaciones-a-mercado-navideno-con-entrada-gratuita/"
     },
@@ -1495,7 +1523,7 @@
       "nota_horario": "19:00",
       "titulo": "Candlelight: Tributo a Queen",
       "lugar": "La Lonja",
-      "precio": "Desde $430",
+      "precio": "$430–$865",
       "gratis": false,
       "categoria": "música",
       "url": "https://www.tomaticket.com/es-mx/bilhete-candlelight-tributo-a-queen-san-luis-potosi"
@@ -1509,7 +1537,7 @@
       "nota_horario": "21:00",
       "titulo": "Candlelight: Clásicos de Navidad",
       "lugar": "La Lonja",
-      "precio": "Desde $420",
+      "precio": "$405–$820",
       "gratis": false,
       "categoria": "música",
       "url": "https://www.rallytakesthetrain.com/christmas-events/candlelight-clasicos-de-navidad-san-luis-potosi-mx"
@@ -1523,7 +1551,7 @@
       "nota_horario": "20:00",
       "titulo": "Burn In Noise en SLP",
       "lugar": "Concept Club",
-      "precio": "Desde $250",
+      "precio": "$250",
       "gratis": false,
       "categoria": "música",
       "url": "https://www.eventbrite.com/d/mexico--soledad-de-graciano-s%C3%A1nchez/eventos-san-luis-potos%C3%AD/"
@@ -1551,7 +1579,7 @@
       "nota_horario": "07:30",
       "titulo": "Segunda Carrera Atlética Policial 2026",
       "lugar": "Comandancia Central, Insurgentes 300, Centro Histórico",
-      "precio": "$250 (policías: donativo de un juguete no bélico)",
+      "precio": "$250",
       "gratis": false,
       "categoria": "otro",
       "url": "https://planoinformativo.com/1184280/convocan-a-participar-en-la-segunda-carrera-atletica-policial-2026"
