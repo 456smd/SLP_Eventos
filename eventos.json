@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-30T07:20:55-06:00",
+  "actualizado": "2026-11-30T14:22:09-06:00",
   "eventos": [
     {
       "categoria": "festival",
@@ -720,9 +720,9 @@
       "id": "2026-12-01-encendido-navidad-verde",
       "fecha": "2026-12-01",
       "fecha_fin": null,
-      "hora": null,
+      "hora": "18:00",
       "hora_fin": null,
-      "nota_horario": "sin hora publicada",
+      "nota_horario": "18:00",
       "titulo": "Encendido Navidad Verde",
       "lugar": "Plaza de Fundadores",
       "precio": "Gratis",
