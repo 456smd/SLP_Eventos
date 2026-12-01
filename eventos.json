@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-11-30T14:22:09-06:00",
+  "actualizado": "2026-12-01T07:17:55-06:00",
   "eventos": [
     {
       "categoria": "festival",
@@ -29,20 +29,6 @@
       "precio": "Gratis",
       "titulo": "Rodando Film Festival 14",
       "url": "https://www.facebook.com/RodandoFilmFestival"
-    },
-    {
-      "categoria": "teatro",
-      "fecha": "2026-11-23",
-      "fecha_fin": null,
-      "gratis": false,
-      "hora": "20:00",
-      "hora_fin": null,
-      "id": "2026-11-23-el-cascanueces-world-ballet-tour",
-      "lugar": "Teatro del Centro Cultural Universitario Bicentenario",
-      "nota_horario": "20:00",
-      "precio": "$875",
-      "titulo": "El Cascanueces — World Ballet Tour",
-      "url": "https://www.rallytakesthetrain.com/christmas-events/navidad-con-ninos-san-luis-potosi"
     },
     {
       "categoria": "festival",
@@ -857,6 +843,20 @@
       "url": "https://boletomovil.com/evento/lara-campos-en-slp-2026-11-20"
     },
     {
+      "id": "2026-12-04-recitales-de-fin-de-semestre-ceart-san-luis",
+      "fecha": "2026-12-04",
+      "fecha_fin": "2026-12-10",
+      "hora": "18:00",
+      "hora_fin": null,
+      "nota_horario": "del 4 al 10 dic, 18:00",
+      "titulo": "Recitales de Fin de Semestre — CEART San Luis",
+      "lugar": "Centro de las Artes de San Luis Potosí (CEART)",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "música",
+      "url": "https://opslp.mx/ceart-san-luis-presenta-recitales-de-fin-de-semestre/"
+    },
+    {
       "id": "2026-12-04-festival-de-coros-navidenos-4a-edicion",
       "fecha": "2026-12-04",
       "fecha_fin": null,
@@ -1009,6 +1009,20 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://pulsoslp.com.mx/amp/cultura/festival-de-coros-navidenos-ipba-2023-en-diciembre/2112496"
+    },
+    {
+      "id": "2026-12-05-noche-astronomica-villa-quien",
+      "fecha": "2026-12-05",
+      "fecha_fin": null,
+      "hora": "18:00",
+      "hora_fin": "22:00",
+      "nota_horario": "18:00–22:00",
+      "titulo": "Noche Astronómica Villa Quién",
+      "lugar": "Museo Laberinto de las Ciencias y las Artes",
+      "precio": "$100",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://opslp.mx/museo-laberinto-prepara-noche-astronomica-navidena/"
     },
     {
       "categoria": "música",
@@ -1240,10 +1254,10 @@
       "fecha_fin": null,
       "gratis": false,
       "hora": "21:00",
-      "hora_fin": null,
+      "hora_fin": "23:30",
       "id": "2026-12-07-ricardo-arjona-lo-que-el-seco-no-dijo-tour",
       "lugar": "Arena Potosí",
-      "nota_horario": "21:00",
+      "nota_horario": "21:00–23:30",
       "precio": "$600–$3,500",
       "titulo": "Ricardo Arjona — Lo Que el Seco No Dijo Tour",
       "url": "https://mgnoticias.mx/falta-poco-para-ricardo-arjona-en-san-luis-potosi/"
@@ -1386,7 +1400,7 @@
       "precio": "sin precio publicado",
       "gratis": false,
       "categoria": "música",
-      "url": "https://goallconcerts.com/es/evento/costa-de-ambar-san-luis-potosi-2026-11-15"
+      "url": "https://www.viagogo.com.mx/Boletos-Conciertos/Otros-Conciertos/Lara-Campos-Boletos/E-162071965?backUrl=/Boletos-Conciertos/Otros-Conciertos/Lara-Campos-Boletos&lg=-100.9855409&lt=22.1564699&quantity=2&rows&sections&ticketClasses"
     },
     {
       "id": "2026-12-12-aquihayaquihay",
@@ -1431,6 +1445,20 @@
       "url": "https://www.instagram.com/p/Df-drYuB9G3/"
     },
     {
+      "id": "2026-12-12-virgen-de-guadalupe",
+      "fecha": "2026-12-12",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Virgen de Guadalupe",
+      "lugar": "Santuario de Guadalupe",
+      "precio": "Gratis",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://www.sanluisway.com/es/events/christmas-2026"
+    },
+    {
       "id": "2026-12-13-carrera-paso-rosa-2026",
       "fecha": "2026-12-13",
       "fecha_fin": null,
@@ -1470,7 +1498,7 @@
       "nota_horario": "10:00–18:00",
       "precio": "Gratis",
       "titulo": "Mi Market San Luis: Vive la Magia de la Navidad",
-      "url": "https://elheraldoslp.com.mx/new/2026/11/22/fenapo-abrira-sus-instalaciones-a-mercado-navideno-con-entrada-gratuita/"
+      "url": "https://fenapo.slp.gob.mx/noticias/2026/11/26/fenapo-abrir%C3%A1-sus-instalaciones-a-mercado-navide%C3%B1o-con-entrada-gratuita/"
     },
     {
       "categoria": "música",
@@ -1597,6 +1625,20 @@
       "gratis": true,
       "categoria": "otro",
       "url": "https://sanluis.globalmedia.mx/articles/inician_los_registros_para_la_santa_carrera_2026"
+    },
+    {
+      "id": "2026-12-20-bryndis-por-siempre",
+      "fecha": "2026-12-20",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Bryndis por siempre",
+      "lugar": "Teatro de la Ciudad, Parque Tangamanga I",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://eventos.visitasanluispotosi.com/tag/invierno/"
     },
     {
       "categoria": "música",
