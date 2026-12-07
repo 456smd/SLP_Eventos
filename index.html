@@ -247,6 +247,10 @@
   }
   function normal(s) { return texto(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function finDe(ev) { return ev.fecha_fin && ev.fecha_fin > ev.fecha ? ev.fecha_fin : ev.fecha; }
+  // Duración en días (1 si no tiene fecha_fin). Regla de Julio (7 dic 2026):
+  // en cada día, primero los eventos de 1 día por horario, luego los de 2 días,
+  // luego los de 3 y al final los de más de 3 días.
+  function duracion(ev) { return Math.round((aFecha(finDe(ev)) - aFecha(ev.fecha)) / 86400000) + 1; }
 
   function limpiarEventos(lista) {
     return (Array.isArray(lista) ? lista : []).filter(function (ev) {
@@ -267,6 +271,8 @@
       };
     }).sort(function (a, b) {
       if (a.fecha !== b.fecha) return a.fecha < b.fecha ? -1 : 1;
+      var da = duracion(a), db = duracion(b);
+      if (da !== db) return da - db;
       if (a.hora && b.hora) return a.hora < b.hora ? -1 : a.hora > b.hora ? 1 : 0;
       if (a.hora) return -1;
       if (b.hora) return 1;
@@ -403,6 +409,8 @@
     Object.keys(porDia).forEach(function (d) {
       porDia[d].sort(function (a, b) {
         var x = a.ev, y = b.ev;
+        var dx = duracion(x), dy = duracion(y);
+        if (dx !== dy) return dx - dy;
         if (x.hora && y.hora) return x.hora < y.hora ? -1 : x.hora > y.hora ? 1 : 0;
         return x.hora ? -1 : y.hora ? 1 : 0;
       });
