@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-07T09:45:32-06:00",
+ "actualizado": "2026-12-07T09:52:47-06:00",
  "eventos": [
   {
    "id": "2026-09-24-ruta-5rs",
@@ -2115,6 +2115,20 @@
    "gratis": false,
    "categoria": "música",
    "url": "https://www.tomaticket.es/en-es/entrades-gano-el-atlas-tour-en-san-luis-potosi-san-luis-potosi"
+  },
+  {
+   "id": "2027-05-15-san-luis-metal-fest-2027",
+   "fecha": "2027-05-15",
+   "fecha_fin": "2027-05-16",
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "15 y 16 may 2027",
+   "titulo": "San Luis Metal Fest 2027 — The Rise of Shadows",
+   "lugar": "Teatro del Pueblo, FENAPO",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "festival",
+   "url": "https://www.facebook.com/100050676510566/posts/pfbid02FchT2rJYfrNxvdhcSiGMrvwNMrFVNJSRoriqtFhVhDefjSit89aY5ewcaqtoMfqjl/"
   }
  ]
 }

@@ -135,12 +135,12 @@
         <option value="pasada">Semana pasada</option>
         <option value="hoy" selected>Hoy</option>
         <option value="semana">Esta semana</option>
-        <option value="noviembre">Noviembre</option>
         <option value="diciembre">Diciembre</option>
         <option value="enero">Enero</option>
         <option value="febrero">Febrero</option>
         <option value="marzo">Marzo</option>
         <option value="abril">Abril</option>
+        <option value="mayo">Mayo</option>
       </select>
     </div>
   </div>
@@ -170,18 +170,19 @@
   ];
 
   var estado = { periodo: 'hoy' };   // vista inicial al entrar: Hoy
-  // Periodos del selector. Los meses son los que tienen eventos publicados:
-  // noviembre y diciembre de 2026, enero, febrero, marzo y abril de 2027.
+  // Periodos del selector. Los meses son siempre 6: el mes actual y los
+  // 5 siguientes (regla de Julio, 7 dic 2026). Hoy: diciembre de 2026 y
+  // enero, febrero, marzo, abril y mayo de 2027.
   function periodoRango(periodo, hoy) {
     var ini, fin;
     if (periodo === 'hoy') { ini = hoy; fin = hoy; }
     else if (periodo === 'semana') { ini = lunesDe(hoy); fin = sumarDias(ini, 6); }
-    else if (periodo === 'noviembre') { ini = '2026-11-01'; fin = '2026-11-30'; }
     else if (periodo === 'diciembre') { ini = '2026-12-01'; fin = '2026-12-31'; }
     else if (periodo === 'enero') { ini = '2027-01-01'; fin = '2027-01-31'; }
     else if (periodo === 'febrero') { ini = '2027-02-01'; fin = '2027-02-28'; }
     else if (periodo === 'marzo') { ini = '2027-03-01'; fin = '2027-03-31'; }
     else if (periodo === 'abril') { ini = '2027-04-01'; fin = '2027-04-30'; }
+    else if (periodo === 'mayo') { ini = '2027-05-01'; fin = '2027-05-31'; }
     // Semana pasada: solo los 7 días anteriores. Lo que terminó hace más de
     // una semana ya no aparece en ninguna vista.
     else if (periodo === 'pasada') { return { ini: sumarDias(hoy, -7), fin: sumarDias(hoy, -1) }; }
@@ -195,12 +196,12 @@
     if (periodo === 'pasada') return 'Semana pasada · ' + rango(r.ini, r.fin, true);
     if (periodo === 'hoy') return 'Hoy, ' + nombreDia(r.ini);
     if (periodo === 'semana') return 'Semana ' + rango(r.ini, r.fin, true);
-    if (periodo === 'noviembre') return 'Noviembre de 2026';
     if (periodo === 'diciembre') return 'Diciembre de 2026';
     if (periodo === 'enero') return 'Enero de 2027';
     if (periodo === 'febrero') return 'Febrero de 2027';
     if (periodo === 'marzo') return 'Marzo de 2027';
     if (periodo === 'abril') return 'Abril de 2027';
+    if (periodo === 'mayo') return 'Mayo de 2027';
     return 'Semana ' + rango(r.ini, r.fin, true);
   }
   var ultimoTexto = null;
