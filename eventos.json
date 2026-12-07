@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-07T09:52:47-06:00",
+ "actualizado": "2026-12-07T11:14:34-06:00",
  "eventos": [
   {
    "id": "2026-09-24-ruta-5rs",
@@ -1249,6 +1249,20 @@
    "url": "https://www.sanluisway.com/es/events/christmas-2026"
   },
   {
+   "id": "2026-12-09-recital-navideno-academia-musical-inspiratio",
+   "fecha": "2026-12-09",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Recital Navideño — Academia Musical Inspiratio",
+   "lugar": "Casa de Cultura del Barrio de San Miguelito, Calz. de Guadalupe 489",
+   "precio": "Entrada libre",
+   "gratis": true,
+   "categoria": "música",
+   "url": "https://lapelotera.mx/2026/12/07/casa-de-cultura-de-san-miguelito-presentara-recital-navideno/"
+  },
+  {
    "categoria": "música",
    "fecha": "2026-12-09",
    "fecha_fin": null,
@@ -2005,6 +2019,20 @@
    "url": "https://www.bandsintown.com/es/c/san-luis-potosi-mexico"
   },
   {
+   "id": "2027-01-27-por-que-los-hombres-aman-a-las-cabronas",
+   "fecha": "2027-01-27",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "¿Por qué los hombres aman a las cabronas?",
+   "lugar": "Teatro de la Paz",
+   "precio": "$560–$1,008",
+   "gratis": false,
+   "categoria": "teatro",
+   "url": "https://notelimites.com/en/eventos/porque-los-hombres-aman-a-las-cabronas-sb-molaem-0127"
+  },
+  {
    "categoria": "música",
    "fecha": "2027-01-29",
    "fecha_fin": null,
@@ -2019,6 +2047,48 @@
    "url": "https://www.bandsintown.com/es/v/10315508-bunker-57"
   },
   {
+   "id": "2027-01-30-candlelight-ed-sheeran-coldplay",
+   "fecha": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Candlelight: Ed Sheeran & Coldplay",
+   "lugar": "La Lonja, Ignacio Aldama 310",
+   "precio": "desde $430",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://www.vamoseventos.com/en/venue/la-lonja-san-luis-potosi"
+  },
+  {
+   "id": "2027-01-30-ramon-alberto-la-sombra-de-juan-gabriel",
+   "fecha": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "hora_fin": null,
+   "nota_horario": "20:00",
+   "titulo": "Ramón Alberto \"La Sombra\" de Juan Gabriel",
+   "lugar": "Teatro de la Paz",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://notelimites.com/eventos/ramon-alberto-la-sombra-de-juan-gabriel-en-san-luis-arema-21899-0131"
+  },
+  {
+   "id": "2027-01-30-candlelight-tributo-a-adele",
+   "fecha": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "hora_fin": null,
+   "nota_horario": "21:00",
+   "titulo": "Candlelight: Tributo a Adele",
+   "lugar": "La Lonja, Ignacio Aldama 310",
+   "precio": "desde $430",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://feverup.com/m/837294"
+  },
+  {
    "categoria": "música",
    "fecha": "2027-01-30",
    "fecha_fin": null,
@@ -2031,6 +2101,76 @@
    "precio": "sin precio publicado",
    "titulo": "Conjunto Primavera, La Firma y Sanyer — El Concierto del Año",
    "url": "https://www.jambase.com/show/conjunto-primavera-teatro-de-la-ciudad-20270130"
+  },
+  {
+   "id": "2027-02-07-carrera-juntos-avanzamos-2027",
+   "fecha": "2027-02-07",
+   "fecha_fin": null,
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "sin hora publicada",
+   "titulo": "Carrera Juntos Avanzamos 2027 (3K, 5K y 10K)",
+   "lugar": "Centro de Negocios Potosí, Blvd. Antonio Rocha Cordero 125",
+   "precio": "desde $400",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://www.juntos.org.mx/cartflows_step/carrera-2027/"
+  },
+  {
+   "id": "2027-02-12-costel",
+   "fecha": "2027-02-12",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "hora_fin": null,
+   "nota_horario": "20:00",
+   "titulo": "Costel",
+   "lugar": "Cineteca Alameda, Av. Universidad 575",
+   "precio": "$660–$1,100",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://boletohub.com/evento/ch-eq6g"
+  },
+  {
+   "id": "2027-02-20-candlelight-lo-mejor-de-hans-zimmer",
+   "fecha": "2027-02-20",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Candlelight: Lo Mejor de Hans Zimmer",
+   "lugar": "La Lonja, Ignacio Aldama 310",
+   "precio": "desde $352",
+   "gratis": false,
+   "categoria": "música",
+   "url": "http://feverup.com/m/156627?ad_id=120248876026770678&media_type=video"
+  },
+  {
+   "id": "2027-02-20-candlelight-las-cuatro-estaciones-de-vivaldi",
+   "fecha": "2027-02-20",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "hora_fin": null,
+   "nota_horario": "21:00",
+   "titulo": "Candlelight: Las Cuatro Estaciones de Vivaldi",
+   "lugar": "La Lonja, Ignacio Aldama 310",
+   "precio": "desde $430",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://www.tomaticket.com/es-mx/entradas-candlelight-las-cuatro-estaciones-de-vivaldi-en-san-luis-potosi"
+  },
+  {
+   "id": "2027-02-20-nsqk-mosca-tour",
+   "fecha": "2027-02-20",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "hora_fin": null,
+   "nota_horario": "21:00",
+   "titulo": "NSQK — Mosca Tour",
+   "lugar": "Teatro de la Ciudad, Parque Tangamanga I",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://www.milenio.com/espectaculos/musica/nsqk-anuncia-gira-mundial-2027-fechas-ciudades-boletos"
   },
   {
    "id": "2027-02-28-legion-of-the-damned",
@@ -2075,6 +2215,20 @@
    "url": "https://aztechmetal.space/evento-tierra-santa-san-luis-potosi-2027-03-06.html"
   },
   {
+   "id": "2027-03-06-victor-mendivil-no-hay-angeles-aqui-tour",
+   "fecha": "2027-03-06",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "hora_fin": null,
+   "nota_horario": "21:00",
+   "titulo": "Víctor Mendívil — No Hay Ángeles Aquí Tour",
+   "lugar": "Teatro de la Ciudad, Parque Tangamanga II",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://derevenmexico.com/victor-mendivil-en-san-luis-potosi-2027/"
+  },
+  {
    "categoria": "música",
    "fecha": "2027-03-20",
    "fecha_fin": null,
@@ -2087,6 +2241,20 @@
    "precio": "sin precio publicado",
    "titulo": "Luis Ángel “El Flaco” y Saúl “El Jaguar”",
    "url": "https://escenariosnoticias.com.mx/anuncian-concierto-de-luis-angel-el-flaco-y-saul-el-jaguar-en-san-luis-potosi/"
+  },
+  {
+   "id": "2027-03-28-festival-internacional-san-luis-en-primavera-2027",
+   "fecha": "2027-03-28",
+   "fecha_fin": "2027-04-04",
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "28 mar–4 abr",
+   "titulo": "Festival Internacional San Luis en Primavera 2027 (5.ª edición)",
+   "lugar": "Plaza de los Fundadores y Plaza Aranzazú",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "festival",
+   "url": "https://visitasanluispotosi.com/semana-santa/"
   },
   {
    "id": "2027-04-03-candlelight-tributo-a-juan-gabriel",
