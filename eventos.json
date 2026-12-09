@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-08T07:17:59-06:00",
+ "actualizado": "2026-12-09T07:30:00-06:00",
  "eventos": [
   {
    "id": "2026-09-24-ruta-5rs",
@@ -15,6 +15,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://casadonamariapons.com"
+  },
+  {
+   "id": "2026-11-20-pista-de-hielo-gratuita-y-mercadito-navideno-en-la-upslp",
+   "fecha": "2026-11-20",
+   "fecha_fin": "2026-12-29",
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "del 20 nov al 29 dic, sin hora publicada",
+   "titulo": "Pista de hielo gratuita y Mercadito Navideño en la UPSLP",
+   "lugar": "Universidad Politécnica de San Luis Potosí, Urbano Villalón 500, La Ladrillera",
+   "precio": "Gratis",
+   "gratis": true,
+   "categoria": "otro",
+   "url": "https://www.sanluisway.com/es/events/christmas-2026"
   },
   {
    "id": "2026-11-26-subsuncion-de-la-modernidad-de-carlos-torres",
@@ -127,34 +141,6 @@
    "gratis": false,
    "categoria": "bazar",
    "url": "https://potosinoticias.com/2026/11/25/museo-de-la-mascara-invita-a-su-mercadito-navideno/"
-  },
-  {
-   "id": "2026-12-01-venta-itinerante-integrarte",
-   "fecha": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "09:00",
-   "hora_fin": "14:00",
-   "nota_horario": "09:00–14:00",
-   "titulo": "Venta itinerante Integrarte",
-   "lugar": "Instituto Potosino de Bellas Artes (IPBA)",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "bazar",
-   "url": "https://villatv.mx/sspc-invita-a-conocer-y-adquirir-artesanias-elaboradas-en-centros-penitenciarios/"
-  },
-  {
-   "id": "2026-12-01-encendido-navidad-verde",
-   "fecha": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "hora_fin": null,
-   "nota_horario": "18:00",
-   "titulo": "Encendido Navidad Verde",
-   "lugar": "Plaza de Fundadores",
-   "precio": "Gratis",
-   "gratis": true,
-   "categoria": "otro",
-   "url": "https://www.sanluisway.com/es/events/christmas-2026"
   },
   {
    "categoria": "otro",
@@ -815,20 +801,6 @@
    "url": "https://pulsoslp.com.mx/amp/camerino/conciertos-diciembre-san-luis-potosi-2023-programacion-completa/2112468"
   },
   {
-   "id": "2026-12-05-villa-navidena-plaza-de-los-fundadores",
-   "fecha": "2026-12-05",
-   "fecha_fin": null,
-   "hora": null,
-   "hora_fin": null,
-   "nota_horario": "",
-   "titulo": "Villa Navideña – Plaza de los Fundadores",
-   "lugar": "Plaza de los Fundadores, Centro Histórico",
-   "precio": "Gratis",
-   "gratis": true,
-   "categoria": "otro",
-   "url": "https://lajornadasanluis.com.mx/enciende-gallardo-la-magia-de-la-navidad-en-slp/"
-  },
-  {
    "id": "2026-12-05-yeyo-en-concierto-crazy-turns-1",
    "fecha": "2026-12-05",
    "fecha_fin": null,
@@ -869,6 +841,20 @@
    "precio": "inscripción con costo, precio sin publicar",
    "titulo": "Gran Fondo New York SLP 2026",
    "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
+  },
+  {
+   "id": "2026-12-05-villa-navidena-plaza-de-los-fundadores",
+   "fecha": "2026-12-05",
+   "fecha_fin": "2026-12-30",
+   "hora": "10:00",
+   "hora_fin": "20:00",
+   "nota_horario": "del 5 al 30 dic, 10:00–20:00",
+   "titulo": "Villa Navideña – Plaza de los Fundadores",
+   "lugar": "Plaza de los Fundadores, Centro Histórico",
+   "precio": "Gratis",
+   "gratis": true,
+   "categoria": "otro",
+   "url": "https://lajornadasanluis.com.mx/enciende-gallardo-la-magia-de-la-navidad-en-slp/"
   },
   {
    "categoria": "otro",
@@ -1199,21 +1185,7 @@
    "hora": "19:00",
    "hora_fin": null,
    "nota_horario": "19:00",
-   "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí",
-   "lugar": "Iglesia de Jesucristo de los Santos de los Últimos Días, Terrazas",
-   "precio": "Gratis",
-   "gratis": true,
-   "categoria": "música",
-   "url": "https://cultivarte.mx/agenda-los-conciertos-navidenos-de-la-orquesta-sinfonica/"
-  },
-  {
-   "id": "2026-12-09-ilumina-san-luis-concierto-navideno-con-causa",
-   "fecha": "2026-12-09",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "hora_fin": null,
-   "nota_horario": "19:00",
-   "titulo": "Ilumina San Luis: concierto navideño con causa",
+   "titulo": "Ilumina San Luis: concierto navideño con causa — Orquesta Sinfónica de SLP",
    "lugar": "Iglesia de Jesucristo de los Santos de los Últimos Días, Terrazas 300, Col. Tequisquiapan",
    "precio": "Donativo de dulces y juguetes",
    "gratis": false,
@@ -1275,6 +1247,20 @@
    "gratis": false,
    "categoria": "música",
    "url": "https://www.facebook.com/mibandaelmexicanoficial/posts/pfbid0248QUoS79LCgxpsZ6dSS3qg2aG3upuMfodFBydtx7CApqZjD7MHKYZngccwdJ49sql"
+  },
+  {
+   "id": "2026-12-09-circo-de-las-amazonas-en-san-luis",
+   "fecha": "2026-12-09",
+   "fecha_fin": "2026-12-30",
+   "hora": "19:30",
+   "hora_fin": null,
+   "nota_horario": "del 9 al 30 dic, 19:30",
+   "titulo": "Circo de las Amazonas en San Luis",
+   "lugar": "Circo de las Amazonas",
+   "precio": "Palco $300",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://notelimites.com/eventos/circo-de-las-amazonas-en-san-luis-arema-21866-1223"
   },
   {
    "id": "2026-12-10-gran-posada-navidena-2026-sonora-dinamita-de-lucho-argain",
@@ -1781,6 +1767,20 @@
    "url": "https://www.tomaticket.com/es-mx/bilhete-candlelight-tributo-a-queen-san-luis-potosi"
   },
   {
+   "id": "2026-12-17-proyeccion-el-expreso-polar",
+   "fecha": "2026-12-17",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Proyección: El expreso polar",
+   "lugar": "Museo del Ferrocarril Jesús García Corona",
+   "precio": "$40 adultos, $30 menores",
+   "gratis": false,
+   "categoria": "familia",
+   "url": "https://acontecersanluis.wordpress.com/2026/12/08/museo-del-ferrocarril-presenta-talleres-decembrinos/"
+  },
+  {
    "id": "2026-12-17-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-santiago",
    "fecha": "2026-12-17",
    "fecha_fin": null,
@@ -1809,20 +1809,6 @@
    "url": "https://www.rallytakesthetrain.com/christmas-events/candlelight-clasicos-de-navidad-san-luis-potosi-mx"
   },
   {
-   "categoria": "otro",
-   "fecha": "2026-12-17",
-   "fecha_fin": "2026-12-20",
-   "gratis": false,
-   "hora": "16:00",
-   "hora_fin": "22:00",
-   "id": "2026-12-17-villa-navidena-del-ceart",
-   "lugar": "Museo Leonora Carrington, CEART San Luis",
-   "nota_horario": "del 17 al 20 dic; jue-vie 16:00–22:00, sáb-dom 12:00–22:00",
-   "precio": "$120",
-   "titulo": "Villa Navideña del CEART",
-   "url": "https://cultura.slp.gob.mx/eventos/2026/11/18/villa-navide%C3%B1a/"
-  },
-  {
    "id": "2026-12-17-villa-navidena-en-el-museo-leonora-carrington",
    "fecha": "2026-12-17",
    "fecha_fin": "2026-12-20",
@@ -1835,6 +1821,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://cultura.slp.gob.mx/noticias/2026/12/1/secult-invita-a-disfrutar-de-la-villa-navide%C3%B1a-en-el-museo-leonora-carrington/"
+  },
+  {
+   "id": "2026-12-18-concierto-sinfonico-navideno-con-la-orquesta-asociacion-musica-para-la-vida",
+   "fecha": "2026-12-18",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "hora_fin": null,
+   "nota_horario": "18:00",
+   "titulo": "Concierto Sinfónico Navideño con la Orquesta Asociación Música para la Vida",
+   "lugar": "Plaza del Carmen",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
    "id": "2026-12-18-burn-in-noise-en-slp",
@@ -2005,18 +2005,46 @@
    "url": "https://sanluis.globalmedia.mx/articles/inician_los_registros_para_la_santa_carrera_2026"
   },
   {
-   "id": "2026-12-22-circo-de-las-amazonas-en-san-luis",
-   "fecha": "2026-12-22",
+   "id": "2026-12-20-espectaculo-navideno-zerendipia",
+   "fecha": "2026-12-20",
    "fecha_fin": null,
-   "hora": "19:30",
+   "hora": "21:00",
    "hora_fin": null,
-   "nota_horario": "19:30",
-   "titulo": "Circo de las Amazonas en San Luis",
-   "lugar": "Circo de las Amazonas",
+   "nota_horario": "21:00",
+   "titulo": "Espectáculo Navideño Zerendipia",
+   "lugar": "Plaza de Armas",
    "precio": "sin precio publicado",
    "gratis": false,
-   "categoria": "otro",
-   "url": "https://notelimites.com/eventos/circo-de-las-amazonas-en-san-luis-arema-21866-1223"
+   "categoria": "familia",
+   "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+  },
+  {
+   "id": "2026-12-22-bohemia-navidena-con-fernando-de-la-mora",
+   "fecha": "2026-12-22",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Bohemia Navideña con Fernando de la Mora",
+   "lugar": "Plaza de Aranzazú",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+  },
+  {
+   "id": "2026-12-23-caravana-navidena",
+   "fecha": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "14:00",
+   "hora_fin": null,
+   "nota_horario": "14:00",
+   "titulo": "Caravana Navideña",
+   "lugar": "Varios puntos de la ciudad",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "familia",
+   "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
    "id": "2026-12-25-fiesta-de-luz-edicion-invierno",
@@ -2045,6 +2073,20 @@
    "gratis": false,
    "categoria": "música",
    "url": "https://www.sanluisway.com/es/events/all"
+  },
+  {
+   "id": "2026-12-27-espectaculo-navideno-zerendipia",
+   "fecha": "2026-12-27",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "hora_fin": null,
+   "nota_horario": "20:00",
+   "titulo": "Espectáculo Navideño Zerendipia",
+   "lugar": "Plaza del Carmen",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "familia",
+   "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
    "id": "2026-12-28-premiacion-del-concurso-de-pinatas-tradicionales-navidenas",
