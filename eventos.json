@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-10T07:30:00-06:00",
+ "actualizado": "2026-12-11T07:17:02-06:00",
  "eventos": [
   {
    "id": "2026-09-24-ruta-5rs",
@@ -87,20 +87,6 @@
    "url": "https://cultura.slp.gob.mx/eventos/2026/11/18/daisies-emilies-and-lilies/"
   },
   {
-   "categoria": "bazar",
-   "fecha": "2026-11-28",
-   "fecha_fin": "2026-12-05",
-   "gratis": true,
-   "hora": "11:30",
-   "hora_fin": "20:00",
-   "id": "2026-11-28-unibazar-uaslp-2026",
-   "lugar": "Centro Cultural Universitario Bicentenario",
-   "nota_horario": "11:30–20:00, del 28 nov al 5 dic",
-   "precio": "Entrada libre",
-   "titulo": "Unibazar UASLP 2026",
-   "url": "https://wp.uaslp.mx/noticias/comunidad/unibazar-uaslp-llenara-de-ambiente-navideno-el-centro-cultural-universitario-bicentenario/"
-  },
-  {
    "categoria": "otro",
    "fecha": "2026-11-28",
    "fecha_fin": "2026-12-09",
@@ -113,6 +99,20 @@
    "precio": "Entrada libre (muestra de danza del 9 dic: $80)",
    "titulo": "Resultados académicos de la Escuela de Iniciación Artística del CEART",
    "url": "https://opslp.mx/la-eiaa-del-ceart-san-luis-presentara-los-resultados-academicos-del-semestre-agosto-diciembre-2026/"
+  },
+  {
+   "categoria": "bazar",
+   "fecha": "2026-11-28",
+   "fecha_fin": "2026-12-05",
+   "gratis": true,
+   "hora": "11:30",
+   "hora_fin": "20:00",
+   "id": "2026-11-28-unibazar-uaslp-2026",
+   "lugar": "Centro Cultural Universitario Bicentenario",
+   "nota_horario": "11:30–20:00, del 28 nov al 5 dic",
+   "precio": "Entrada libre",
+   "titulo": "Unibazar UASLP 2026",
+   "url": "https://wp.uaslp.mx/noticias/comunidad/unibazar-uaslp-llenara-de-ambiente-navideno-el-centro-cultural-universitario-bicentenario/"
   },
   {
    "fecha": "2026-11-28",
@@ -157,88 +157,18 @@
    "url": "https://cultura.slp.gob.mx/eventos/2026/11/18/belenes-del-mundo/"
   },
   {
-   "id": "2026-12-03-encendido-del-arbol-de-navidad-en-teatro-de-la-paz",
+   "id": "2026-12-03-villa-navidena-inclusiva-del-dif-municipal",
    "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "hora": "17:00",
-   "hora_fin": null,
-   "nota_horario": "17:00",
-   "titulo": "Encendido del árbol de Navidad en Teatro de la Paz",
-   "lugar": "Teatro de la Paz",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://www.sanluisway.com/es/events/this-week"
-  },
-  {
-   "id": "2026-12-03-exposicion-colectiva-memoria-ram-eiia",
-   "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "hora": "17:00",
-   "hora_fin": null,
-   "nota_horario": "17:00",
-   "titulo": "Exposición colectiva MEMORIA RAM (EIIA)",
-   "lugar": "CEART, Sala 2 de Plaza Centenario",
+   "fecha_fin": "2027-01-06",
+   "hora": "10:00",
+   "hora_fin": "22:00",
+   "nota_horario": "del 3 dic al 6 ene, 10:00–22:00",
+   "titulo": "Villa Navideña Inclusiva del DIF Municipal",
+   "lugar": "Calle Francisco I. Madero, Centro Histórico",
    "precio": "Entrada libre",
    "gratis": true,
-   "categoria": "otro",
-   "url": "https://www.zunoticia.com/noticias-de-san-lui-potosi/2026/11/23/la-eiia-del-ceart-san-luis-presentara-los-resultados-academicos-del-semestre-agosto-diciembre-2026/"
-  },
-  {
-   "id": "2026-12-03-temporada-de-cierre-de-artes-escenicas-ceart-presentaciones-coreograficas",
-   "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "hora": "17:00",
-   "hora_fin": "19:00",
-   "nota_horario": "17:00–19:00",
-   "titulo": "Temporada de Cierre de Artes Escénicas CEART – Presentaciones coreográficas",
-   "lugar": "Teatro Polivalente, CEART San Luis Potosí",
-   "precio": "$80",
-   "gratis": false,
-   "categoria": "teatro",
-   "url": "https://opslp.mx/ceart-san-luis-presenta-temporada-de-artes-escenicas/"
-  },
-  {
-   "id": "2026-12-03-recital-de-bateria-de-la-eiia",
-   "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "hora_fin": null,
-   "nota_horario": "18:00",
-   "titulo": "Recital de Batería de la EIIA",
-   "lugar": "CEART, Sala de Conciertos del Área de Música",
-   "precio": "Entrada libre",
-   "gratis": true,
-   "categoria": "música",
-   "url": "https://www.zunoticia.com/noticias-de-san-lui-potosi/2026/11/23/la-eiia-del-ceart-san-luis-presentara-los-resultados-academicos-del-semestre-agosto-diciembre-2026/"
-  },
-  {
-   "categoria": "otro",
-   "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "gratis": false,
-   "hora": "19:00",
-   "hora_fin": null,
-   "id": "2026-12-03-el-potosinazo-en-el-ring",
-   "lugar": "CEART San Luis Potosí",
-   "nota_horario": "19:00",
-   "precio": "$100–$300",
-   "titulo": "El Potosinazo en el Ring",
-   "url": "https://potosinoticias.com/2026/11/26/presentan-funcion-de-lucha-libre-potosinazo-en-el-ring/"
-  },
-  {
-   "categoria": "teatro",
-   "fecha": "2026-12-03",
-   "fecha_fin": null,
-   "gratis": false,
-   "hora": "20:30",
-   "hora_fin": null,
-   "id": "2026-12-03-el-cascanueces-royal-ukrainian-ballet",
-   "lugar": "Teatro de la Paz",
-   "nota_horario": "20:30",
-   "precio": "$339–$1,808",
-   "titulo": "El Cascanueces — Royal Ukrainian Ballet",
-   "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/vive-la-magia-de-la-fantasia-con-el-cascanueces-en-slp-a-cargo-del-royal-ukrainian-ballet/?outputType=amp"
+   "categoria": "bazar",
+   "url": "https://regionvalles.com/la-magia-de-emprender-y-compartir-llega-al-corazon-del-centro-historico-con-la-villa-navidena-inclusiva-del-dif-municipal/"
   },
   {
    "categoria": "bazar",
@@ -255,18 +185,18 @@
    "url": "https://www.facebook.com/groups/692300341125285/permalink/3003036800051616/"
   },
   {
-   "id": "2026-12-03-villa-navidena-inclusiva-del-dif-municipal",
-   "fecha": "2026-12-03",
-   "fecha_fin": "2027-01-06",
-   "hora": "10:00",
-   "hora_fin": "22:00",
-   "nota_horario": "del 3 dic al 6 ene, 10:00–22:00",
-   "titulo": "Villa Navideña Inclusiva del DIF Municipal",
-   "lugar": "Calle Francisco I. Madero, Centro Histórico",
-   "precio": "Entrada libre",
-   "gratis": true,
-   "categoria": "bazar",
-   "url": "https://regionvalles.com/la-magia-de-emprender-y-compartir-llega-al-corazon-del-centro-historico-con-la-villa-navidena-inclusiva-del-dif-municipal/"
+   "categoria": "teatro",
+   "fecha": "2026-12-04",
+   "fecha_fin": "2026-12-06",
+   "gratis": false,
+   "hora": "11:00",
+   "hora_fin": null,
+   "id": "2026-12-04-navidad-queretana",
+   "lugar": "Teatro San Luis Potosí, Tomasa Estévez 800",
+   "nota_horario": "del 4 al 6 dic: vie 11:00, sáb 19:00, dom 12:00",
+   "precio": "$15",
+   "titulo": "Navidad Queretana",
+   "url": "https://www.facebook.com/IMSSDELEGACIONSLP/posts/pfbid0wqdn6G11jzSrSSRcmsZFe5soroVASh38PobJG4ZwGoMjSjWdBwgC1czGkxJGTY75l"
   },
   {
    "id": "2026-12-04-conferencia-garantias-no-repeticion-responsabilidad-institucional",
@@ -323,6 +253,20 @@
    "gratis": true,
    "categoria": "música",
    "url": "https://planoinformativo.com/1185550/casa-de-cultura-tlaxcala-anuncia-actividades-decembrinas-"
+  },
+  {
+   "id": "2026-12-04-recitales-de-fin-de-semestre-ceart-san-luis",
+   "fecha": "2026-12-04",
+   "fecha_fin": "2026-12-10",
+   "hora": "18:00",
+   "hora_fin": null,
+   "nota_horario": "del 4 al 10 dic, 18:00",
+   "titulo": "Recitales de Fin de Semestre — CEART San Luis",
+   "lugar": "Centro de las Artes de San Luis Potosí (CEART)",
+   "precio": "Entrada libre",
+   "gratis": true,
+   "categoria": "música",
+   "url": "https://opslp.mx/ceart-san-luis-presenta-recitales-de-fin-de-semestre/"
   },
   {
    "id": "2026-12-04-viernes-cultural-barrio-de-tlaxcala",
@@ -479,34 +423,6 @@
    "url": "https://www.instagram.com/reel/DgHD9KuO7VF/"
   },
   {
-   "categoria": "teatro",
-   "fecha": "2026-12-04",
-   "fecha_fin": "2026-12-06",
-   "gratis": false,
-   "hora": "11:00",
-   "hora_fin": null,
-   "id": "2026-12-04-navidad-queretana",
-   "lugar": "Teatro San Luis Potosí, Tomasa Estévez 800",
-   "nota_horario": "del 4 al 6 dic: vie 11:00, sáb 19:00, dom 12:00",
-   "precio": "$15",
-   "titulo": "Navidad Queretana",
-   "url": "https://www.facebook.com/IMSSDELEGACIONSLP/posts/pfbid0wqdn6G11jzSrSSRcmsZFe5soroVASh38PobJG4ZwGoMjSjWdBwgC1czGkxJGTY75l"
-  },
-  {
-   "id": "2026-12-04-recitales-de-fin-de-semestre-ceart-san-luis",
-   "fecha": "2026-12-04",
-   "fecha_fin": "2026-12-10",
-   "hora": "18:00",
-   "hora_fin": null,
-   "nota_horario": "del 4 al 10 dic, 18:00",
-   "titulo": "Recitales de Fin de Semestre — CEART San Luis",
-   "lugar": "Centro de las Artes de San Luis Potosí (CEART)",
-   "precio": "Entrada libre",
-   "gratis": true,
-   "categoria": "música",
-   "url": "https://opslp.mx/ceart-san-luis-presenta-recitales-de-fin-de-semestre/"
-  },
-  {
    "id": "2026-12-05-gfny-kids",
    "fecha": "2026-12-05",
    "fecha_fin": null,
@@ -519,6 +435,34 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
+  },
+  {
+   "id": "2026-12-05-villa-navidena-plaza-de-los-fundadores",
+   "fecha": "2026-12-05",
+   "fecha_fin": "2027-01-06",
+   "hora": "10:00",
+   "hora_fin": "20:00",
+   "nota_horario": "del 5 dic al 6 ene 2027, 10:00–20:00",
+   "titulo": "Villa Navideña – Plaza de los Fundadores",
+   "lugar": "Plaza de los Fundadores, Centro Histórico",
+   "precio": "Gratis",
+   "gratis": true,
+   "categoria": "otro",
+   "url": "https://lajornadasanluis.com.mx/enciende-gallardo-la-magia-de-la-navidad-en-slp/"
+  },
+  {
+   "id": "2026-12-05-bazar-punto-medio-en-macroplaza",
+   "fecha": "2026-12-05",
+   "fecha_fin": "2026-12-06",
+   "hora": "11:00",
+   "hora_fin": "20:00",
+   "nota_horario": "5 y 6 dic, 11:00–20:00",
+   "titulo": "Bazar Punto Medio en Macroplaza",
+   "lugar": "Macroplaza San Luis",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://www.instagram.com/p/DgGPq8tz8-9/"
   },
   {
    "id": "2026-12-05-capital-k-ristmas",
@@ -745,6 +689,20 @@
    "id": "2026-12-05-aztec-warrior-championship-mma-y-boxeo"
   },
   {
+   "categoria": "otro",
+   "fecha": "2026-12-05",
+   "fecha_fin": "2026-12-06",
+   "gratis": false,
+   "hora": null,
+   "hora_fin": null,
+   "id": "2026-12-05-gran-fondo-new-york-slp-2026",
+   "lugar": "Plaza del Carmen, Centro Histórico",
+   "nota_horario": "carrera dom 6, 6:30; GFNY Kids sáb 5, 8:00",
+   "precio": "inscripción con costo, precio sin publicar",
+   "titulo": "Gran Fondo New York SLP 2026",
+   "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
+  },
+  {
    "id": "2026-12-05-homenaje-sinfonico-a-the-beatles",
    "fecha": "2026-12-05",
    "fecha_fin": null,
@@ -771,48 +729,6 @@
    "gratis": false,
    "categoria": "música",
    "url": "https://www.instagram.com/reel/Dgbk4Y7NtyW/"
-  },
-  {
-   "id": "2026-12-05-bazar-punto-medio-en-macroplaza",
-   "fecha": "2026-12-05",
-   "fecha_fin": "2026-12-06",
-   "hora": "11:00",
-   "hora_fin": "20:00",
-   "nota_horario": "5 y 6 dic, 11:00–20:00",
-   "titulo": "Bazar Punto Medio en Macroplaza",
-   "lugar": "Macroplaza San Luis",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "bazar",
-   "url": "https://www.instagram.com/p/DgGPq8tz8-9/"
-  },
-  {
-   "categoria": "otro",
-   "fecha": "2026-12-05",
-   "fecha_fin": "2026-12-06",
-   "gratis": false,
-   "hora": null,
-   "hora_fin": null,
-   "id": "2026-12-05-gran-fondo-new-york-slp-2026",
-   "lugar": "Plaza del Carmen, Centro Histórico",
-   "nota_horario": "carrera dom 6, 6:30; GFNY Kids sáb 5, 8:00",
-   "precio": "inscripción con costo, precio sin publicar",
-   "titulo": "Gran Fondo New York SLP 2026",
-   "url": "https://pulsoslp.com.mx/amp/meta/presentan-el-gran-fondo-nueva-york-slp-2026-/2109325"
-  },
-  {
-   "id": "2026-12-05-villa-navidena-plaza-de-los-fundadores",
-   "fecha": "2026-12-05",
-   "fecha_fin": "2027-01-06",
-   "hora": "10:00",
-   "hora_fin": "20:00",
-   "nota_horario": "del 5 dic al 6 ene 2027, 10:00–20:00",
-   "titulo": "Villa Navideña – Plaza de los Fundadores",
-   "lugar": "Plaza de los Fundadores, Centro Histórico",
-   "precio": "Gratis",
-   "gratis": true,
-   "categoria": "otro",
-   "url": "https://lajornadasanluis.com.mx/enciende-gallardo-la-magia-de-la-navidad-en-slp/"
   },
   {
    "categoria": "otro",
@@ -941,6 +857,20 @@
    "url": "https://opslp.mx/diciembre-sonoro-ofrecera-conciertos-en-el-museo-del-virreinato/"
   },
   {
+   "id": "2026-12-06-domingos-folcloricos-museo-del-ferrocarril",
+   "fecha": "2026-12-06",
+   "fecha_fin": "2026-12-27",
+   "hora": "17:00",
+   "hora_fin": null,
+   "nota_horario": "domingos 6, 13, 20 y 27 dic, 17:00",
+   "titulo": "Domingos folclóricos en el Museo del Ferrocarril",
+   "lugar": "Museo del Ferrocarril Jesús García Corona",
+   "precio": "Gratis",
+   "gratis": true,
+   "categoria": "otro",
+   "url": "https://www.sanluisway.com/es/events/christmas-2026"
+  },
+  {
    "id": "2026-12-06-concierto-navideno-de-la-banda-de-musica-de-la-iv-region-militar-plaza-de-los-fundadores",
    "fecha": "2026-12-06",
    "fecha_fin": null,
@@ -983,18 +913,18 @@
    "url": "https://elheraldoslp.com.mx/new/2026/12/04/slp-tendra-agenda-navidena-cultural-y-musical-del-4-al-7-de-diciembre/"
   },
   {
-   "id": "2026-12-06-domingos-folcloricos-museo-del-ferrocarril",
-   "fecha": "2026-12-06",
-   "fecha_fin": "2026-12-27",
-   "hora": "17:00",
-   "hora_fin": null,
-   "nota_horario": "domingos 6, 13, 20 y 27 dic, 17:00",
-   "titulo": "Domingos folclóricos en el Museo del Ferrocarril",
-   "lugar": "Museo del Ferrocarril Jesús García Corona",
-   "precio": "Gratis",
-   "gratis": true,
+   "id": "2026-12-07-sesiones-de-fotos-navidenas-en-el-museo-nacional-de-la-mascara",
+   "fecha": "2026-12-07",
+   "fecha_fin": "2026-12-31",
+   "hora": "10:00",
+   "hora_fin": "21:00",
+   "nota_horario": "del 7 al 31 dic, 10:00–21:00",
+   "titulo": "Sesiones de fotos navideñas en el Museo Nacional de la Máscara",
+   "lugar": "Museo Nacional de la Máscara",
+   "precio": "sin precio publicado",
+   "gratis": false,
    "categoria": "otro",
-   "url": "https://www.sanluisway.com/es/events/christmas-2026"
+   "url": "https://www.sanluisway.com/es/events/all"
   },
   {
    "id": "2026-12-07-presentacion-del-libro-haciendome-el-destino-de-jose-refugio-martinez-mendoza",
@@ -1033,20 +963,6 @@
    "nota_horario": "del 7 al 30 dic",
    "titulo": "Exposición 'LIBER' — Libros históricos en honor a Sor Juana",
    "lugar": "Museo del Virreinato",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://www.sanluisway.com/es/events/all"
-  },
-  {
-   "id": "2026-12-07-sesiones-de-fotos-navidenas-en-el-museo-nacional-de-la-mascara",
-   "fecha": "2026-12-07",
-   "fecha_fin": "2026-12-31",
-   "hora": "10:00",
-   "hora_fin": "21:00",
-   "nota_horario": "del 7 al 31 dic, 10:00–21:00",
-   "titulo": "Sesiones de fotos navideñas en el Museo Nacional de la Máscara",
-   "lugar": "Museo Nacional de la Máscara",
    "precio": "sin precio publicado",
    "gratis": false,
    "categoria": "otro",
@@ -1179,6 +1095,20 @@
    "url": "https://www.instagram.com/p/DgGQv0wmtxD/"
   },
   {
+   "id": "2026-12-09-circo-de-las-amazonas-en-san-luis",
+   "fecha": "2026-12-09",
+   "fecha_fin": "2027-01-03",
+   "hora": "19:30",
+   "hora_fin": null,
+   "nota_horario": "del 9 dic al 3 ene 2027, 19:30",
+   "titulo": "Circo de las Amazonas en San Luis",
+   "lugar": "Circo de las Amazonas",
+   "precio": "Palco $300",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://notelimites.com/eventos/circo-de-las-amazonas-en-san-luis-arema-21866-1223"
+  },
+  {
    "id": "2026-12-09-5-concierto-cantares-marianos",
    "fecha": "2026-12-09",
    "fecha_fin": null,
@@ -1207,18 +1137,32 @@
    "url": "https://www.facebook.com/mibandaelmexicanoficial/posts/pfbid0248QUoS79LCgxpsZ6dSS3qg2aG3upuMfodFBydtx7CApqZjD7MHKYZngccwdJ49sql"
   },
   {
-   "id": "2026-12-09-circo-de-las-amazonas-en-san-luis",
-   "fecha": "2026-12-09",
-   "fecha_fin": "2027-01-03",
-   "hora": "19:30",
-   "hora_fin": null,
-   "nota_horario": "del 9 dic al 3 ene 2027, 19:30",
-   "titulo": "Circo de las Amazonas en San Luis",
-   "lugar": "Circo de las Amazonas",
-   "precio": "Palco $300",
+   "id": "2026-12-10-cdtar-winter-cup-2026",
+   "fecha": "2026-12-10",
+   "fecha_fin": "2026-12-13",
+   "hora": "10:00",
+   "hora_fin": "18:00",
+   "nota_horario": "del 10 dic al 13 dic, 10:00–18:00",
+   "titulo": "CDTAR Winter Cup 2026",
+   "lugar": "CDTAR Plan de San Luis y unidades deportivas Adolfo López Mateos, José López Portillo, Satélite e INPOJUVE",
+   "precio": "sin precio publicado",
    "gratis": false,
    "categoria": "otro",
-   "url": "https://notelimites.com/eventos/circo-de-las-amazonas-en-san-luis-arema-21866-1223"
+   "url": "https://inpode.slp.gob.mx/eventos/2026/11/26/cdtar-winter-cup/"
+  },
+  {
+   "id": "2026-12-10-exposicion-100-carteles-de-la-epoca-de-oro-del-cine-mexicano",
+   "fecha": "2026-12-10",
+   "fecha_fin": "2026-12-31",
+   "hora": "10:00",
+   "hora_fin": "18:00",
+   "nota_horario": "del 10 dic al 31 dic, 10:00–18:00",
+   "titulo": "Exposición '100 carteles de la Época de Oro del cine mexicano'",
+   "lugar": "Museo del Virreinato, El Atrio",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://cultura.slp.gob.mx/noticias/2026/11/29/el-museo-del-virreinato-mantiene-en-exhibición-100-carteles-de-la-época-de-oro-del-cine-mexicano/"
   },
   {
    "id": "2026-12-10-recorrido-tradicion-guadalupana",
@@ -1249,20 +1193,6 @@
    "url": "https://www.facebook.com/SLPMunicipio/posts/pfbid0B2SiMVsy4UjZkd64EWnDJ4uVJGwtK5beNUBKY8fMfZf4Uu1i1P38rv38JxAUEoR3l"
   },
   {
-   "id": "2026-12-10-pastorela-en-nahuatl-en-la-caja-negra-del-ceart",
-   "fecha": "2026-12-10",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "hora_fin": null,
-   "nota_horario": "19:00",
-   "titulo": "Pastorela en náhuatl en la Caja Negra del CEART",
-   "lugar": "Caja Negra, Centro de las Artes de San Luis Potosí (CEART)",
-   "precio": "Gratis",
-   "gratis": true,
-   "categoria": "teatro",
-   "url": "https://acontecersanluis.wordpress.com/2026/12/08/ceart-san-luis-presentara-pastorela-en-lengua-nahuatl/"
-  },
-  {
    "id": "2026-12-10-charla-lucha-libre-potosina-tercer-aniversario-y-homenaje-a-la-arena-coliseo",
    "fecha": "2026-12-10",
    "fecha_fin": null,
@@ -1289,6 +1219,20 @@
    "gratis": false,
    "categoria": "música",
    "url": "https://www.sanluisway.com/es/events/all"
+  },
+  {
+   "id": "2026-12-10-pastorela-en-nahuatl-en-la-caja-negra-del-ceart",
+   "fecha": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "Pastorela en náhuatl en la Caja Negra del CEART",
+   "lugar": "Caja Negra, Centro de las Artes de San Luis Potosí (CEART)",
+   "precio": "Gratis",
+   "gratis": true,
+   "categoria": "teatro",
+   "url": "https://acontecersanluis.wordpress.com/2026/12/08/ceart-san-luis-presentara-pastorela-en-lengua-nahuatl/"
   },
   {
    "id": "2026-12-10-los-caroles",
@@ -1319,6 +1263,20 @@
    "url": "https://cultura.slp.gob.mx/eventos/"
   },
   {
+   "id": "2026-12-10-jazz-jam-session-melody-navedo-y-cuarteto",
+   "fecha": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "hora_fin": null,
+   "nota_horario": "20:00",
+   "titulo": "Jazz & Jam Session: Melody Navedo y Cuarteto",
+   "lugar": "El Lío, Barrio de San Sebastián",
+   "precio": "Desde $120",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://www.planomato.com/es/san-luis-potosi/p/jazz-jam-session-melody-navedo-cuarteto"
+  },
+  {
    "id": "2026-12-10-velada-navidena",
    "fecha": "2026-12-10",
    "fecha_fin": null,
@@ -1347,32 +1305,18 @@
    "url": "https://pulsoslp.com.mx/cultura/concierto-poetico-ofrendas-a-moloc-en-museo-federico-silva/2114803"
   },
   {
-   "id": "2026-12-10-jazz-jam-session-melody-navedo-y-cuarteto",
+   "id": "2026-12-10-exposicion-hierro-entre-cenizas",
    "fecha": "2026-12-10",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "hora_fin": null,
-   "nota_horario": "20:00",
-   "titulo": "Jazz & Jam Session: Melody Navedo y Cuarteto",
-   "lugar": "El Lío, Barrio de San Sebastián",
-   "precio": "Desde $120",
-   "gratis": false,
-   "categoria": "música",
-   "url": "https://www.planomato.com/es/san-luis-potosi/p/jazz-jam-session-melody-navedo-cuarteto"
-  },
-  {
-   "id": "2026-12-10-jornada-san-luis-capital-territorios-de-dignidad-por-el-dia-internacional-de-los-derechos-humanos",
-   "fecha": "2026-12-10",
-   "fecha_fin": null,
+   "fecha_fin": "2026-12-18",
    "hora": null,
    "hora_fin": null,
-   "nota_horario": "",
-   "titulo": "Jornada «San Luis Capital: Territorios de Dignidad» por el Día Internacional de los Derechos Humanos",
-   "lugar": "Centro Unión (Uresti 555) y Sala de Cronistas de Palacio Municipal",
+   "nota_horario": "del 10 dic al 18 dic, sin hora publicada",
+   "titulo": "Exposición 'Hierro entre Cenizas'",
+   "lugar": "Lobby del Teatro de la Paz",
    "precio": "sin precio publicado",
    "gratis": false,
    "categoria": "otro",
-   "url": "https://planoinformativo.com/1186321/ayuntamiento-invita-a-jornada-por-los-derechos-humanos"
+   "url": "https://cultura.slp.gob.mx/noticias/2026/11/5/hierro-entre-cenizas-llega-al-lobby-del-teatro-de-la-paz/"
   },
   {
    "id": "2026-12-10-exposicion-la-danza-de-terpsicore",
@@ -1389,48 +1333,6 @@
    "url": "https://www.planomato.com/es/san-luis-potosi/proximos-planes"
   },
   {
-   "id": "2026-12-10-cdtar-winter-cup-2026",
-   "fecha": "2026-12-10",
-   "fecha_fin": "2026-12-13",
-   "hora": "10:00",
-   "hora_fin": "18:00",
-   "nota_horario": "del 10 dic al 13 dic, 10:00–18:00",
-   "titulo": "CDTAR Winter Cup 2026",
-   "lugar": "CDTAR Plan de San Luis y unidades deportivas Adolfo López Mateos, José López Portillo, Satélite e INPOJUVE",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://inpode.slp.gob.mx/eventos/2026/11/26/cdtar-winter-cup/"
-  },
-  {
-   "id": "2026-12-10-exposicion-hierro-entre-cenizas",
-   "fecha": "2026-12-10",
-   "fecha_fin": "2026-12-18",
-   "hora": null,
-   "hora_fin": null,
-   "nota_horario": "del 10 dic al 18 dic, sin hora publicada",
-   "titulo": "Exposición 'Hierro entre Cenizas'",
-   "lugar": "Lobby del Teatro de la Paz",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://cultura.slp.gob.mx/noticias/2026/11/5/hierro-entre-cenizas-llega-al-lobby-del-teatro-de-la-paz/"
-  },
-  {
-   "id": "2026-12-10-exposicion-100-carteles-de-la-epoca-de-oro-del-cine-mexicano",
-   "fecha": "2026-12-10",
-   "fecha_fin": "2026-12-31",
-   "hora": "10:00",
-   "hora_fin": "18:00",
-   "nota_horario": "del 10 dic al 31 dic, 10:00–18:00",
-   "titulo": "Exposición '100 carteles de la Época de Oro del cine mexicano'",
-   "lugar": "Museo del Virreinato, El Atrio",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://cultura.slp.gob.mx/noticias/2026/11/29/el-museo-del-virreinato-mantiene-en-exhibición-100-carteles-de-la-época-de-oro-del-cine-mexicano/"
-  },
-  {
    "id": "2026-12-10-exposicion-sala-emergente-del-grupo-abbaco",
    "fecha": "2026-12-10",
    "fecha_fin": "2026-12-31",
@@ -1443,6 +1345,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://cultura.slp.gob.mx/noticias/2026/12/1/presentarán-la-exposición-sala-emergente-de-18-artistas-del-grupo-abbaco/"
+  },
+  {
+   "id": "2026-12-10-jornada-san-luis-capital-territorios-de-dignidad-por-el-dia-internacional-de-los-derechos-humanos",
+   "fecha": "2026-12-10",
+   "fecha_fin": null,
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "",
+   "titulo": "Jornada «San Luis Capital: Territorios de Dignidad» por el Día Internacional de los Derechos Humanos",
+   "lugar": "Centro Unión (Uresti 555) y Sala de Cronistas de Palacio Municipal",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://planoinformativo.com/1186321/ayuntamiento-invita-a-jornada-por-los-derechos-humanos"
   },
   {
    "id": "2026-12-11-bazar-navideno-de-arte",
@@ -1459,6 +1375,20 @@
    "url": "https://www.facebook.com/museomacslp/posts/pfbid0ndPS7qVK9nPYTS7XovkhT7LrwWdxMByphY9QCfUzPVMPPTSDx4imj1dVk2yYdPyNl"
   },
   {
+   "id": "2026-12-11-la-tiendita-bazarera",
+   "fecha": "2026-12-11",
+   "fecha_fin": "2026-12-13",
+   "hora": "12:00",
+   "hora_fin": "19:00",
+   "nota_horario": "del 11 al 13 dic, 12:00–19:00",
+   "titulo": "La tiendita Bazarera",
+   "lugar": "Julián de los Reyes #440A, Zona Centro",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://www.facebook.com/reel/2223333455224660/"
+  },
+  {
    "id": "2026-12-11-conferencia-la-lucha-libre-vs-los-vampiros-multinacionales",
    "fecha": "2026-12-11",
    "fecha_fin": null,
@@ -1471,6 +1401,34 @@
    "gratis": true,
    "categoria": "otro",
    "url": "https://cultivarte.mx/analizaran-la-lucha-libre-como-forma-de-resistencia-al-capitalismo/"
+  },
+  {
+   "categoria": "otro",
+   "fecha": "2026-12-11",
+   "fecha_fin": "2026-12-12",
+   "gratis": true,
+   "hora": "18:00",
+   "hora_fin": "22:00",
+   "id": "2026-12-11-fiestas-guadalupanas",
+   "lugar": "Santuario de Guadalupe y Calzada de Guadalupe",
+   "nota_horario": "del 11 al 12 dic, 18:00–22:00",
+   "precio": "Gratis",
+   "titulo": "Fiestas Guadalupanas",
+   "url": "https://www.sanluisway.com/es/events/traditional/feast-of-the-virgin-of-guadalupe-2026-35713208"
+  },
+  {
+   "id": "2026-12-11-recital-navideno-de-la-casa-de-cultura-del-barrio-magico-de-tlaxcala",
+   "fecha": "2026-12-11",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "hora_fin": null,
+   "nota_horario": "18:00",
+   "titulo": "Recital navideño de la Casa de Cultura del Barrio Mágico de Tlaxcala",
+   "lugar": "Auditorio Fray Diego de la Magdalena, Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla",
+   "precio": "Entrada libre",
+   "gratis": true,
+   "categoria": "música",
+   "url": "https://cultivarte.mx/barrio-de-tlaxcala-tendra-recitales-de-villancicos-y-conciertos-sinfonicos-gratuitos/"
   },
   {
    "id": "2026-12-11-cuentos-de-navidad-concierto-de-carolers",
@@ -1585,34 +1543,6 @@
    "url": "https://www.planomato.com/es/san-luis-potosi/proximos-planes"
   },
   {
-   "categoria": "otro",
-   "fecha": "2026-12-11",
-   "fecha_fin": "2026-12-12",
-   "gratis": true,
-   "hora": "18:00",
-   "hora_fin": "22:00",
-   "id": "2026-12-11-fiestas-guadalupanas",
-   "lugar": "Santuario de Guadalupe y Calzada de Guadalupe",
-   "nota_horario": "del 11 al 12 dic, 18:00–22:00",
-   "precio": "Gratis",
-   "titulo": "Fiestas Guadalupanas",
-   "url": "https://www.sanluisway.com/es/events/traditional/feast-of-the-virgin-of-guadalupe-2026-35713208"
-  },
-  {
-   "id": "2026-12-11-la-tiendita-bazarera",
-   "fecha": "2026-12-11",
-   "fecha_fin": "2026-12-13",
-   "hora": "12:00",
-   "hora_fin": "19:00",
-   "nota_horario": "del 11 al 13 dic, 12:00–19:00",
-   "titulo": "La tiendita Bazarera",
-   "lugar": "Julián de los Reyes #440A, Zona Centro",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "bazar",
-   "url": "https://www.facebook.com/reel/2223333455224660/"
-  },
-  {
    "id": "2026-12-12-carrera-rosa-guadalupana",
    "fecha": "2026-12-12",
    "fecha_fin": null,
@@ -1639,6 +1569,34 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://sanluis.eluniversal.com.mx/estado/la-fe-toma-las-calles-de-slp-esperan-300-peregrinaciones-en-el-santuario-de-guadalupe/?outputType=amp"
+  },
+  {
+   "id": "2026-12-12-bazar-punto-medio-en-macroplaza-2a-edicion",
+   "fecha": "2026-12-12",
+   "fecha_fin": "2026-12-24",
+   "hora": "11:00",
+   "hora_fin": "20:00",
+   "nota_horario": "segunda edición, del 12 al 24 dic, 11:00–20:00",
+   "titulo": "Bazar Punto Medio en Macroplaza (2ª edición)",
+   "lugar": "Macroplaza San Luis",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://www.instagram.com/p/DgGPq8tz8-9/"
+  },
+  {
+   "id": "2026-12-12-peregrinacion-sonidera-san-luis-potosi",
+   "fecha": "2026-12-12",
+   "fecha_fin": null,
+   "hora": "15:00",
+   "hora_fin": null,
+   "nota_horario": "15:00",
+   "titulo": "Peregrinación Sonidera San Luis Potosí",
+   "lugar": "Santuario de Guadalupe",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://www.instagram.com/reel/Df4zmkuRtgu/"
   },
   {
    "categoria": "música",
@@ -1725,6 +1683,20 @@
    "url": "https://www.instagram.com/p/Df-drYuB9G3/"
   },
   {
+   "id": "2026-12-12-encuentro-potosino-planetario",
+   "fecha": "2026-12-12",
+   "fecha_fin": "2026-12-13",
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "del 12 al 13 dic, sin hora publicada",
+   "titulo": "Encuentro Potosino — Planetario",
+   "lugar": "Parque Tangamanga I, Planetario",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://www.instagram.com/p/DgvIJveIXDc/"
+  },
+  {
    "id": "2026-12-12-maraton-navideno-libreria-nomada-slp",
    "fecha": "2026-12-12",
    "fecha_fin": "2026-12-13",
@@ -1737,20 +1709,6 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://www.instagram.com/reel/DgYBcFcB-2a/"
-  },
-  {
-   "id": "2026-12-12-bazar-punto-medio-en-macroplaza-2a-edicion",
-   "fecha": "2026-12-12",
-   "fecha_fin": "2026-12-24",
-   "hora": "11:00",
-   "hora_fin": "20:00",
-   "nota_horario": "segunda edición, del 12 al 24 dic, 11:00–20:00",
-   "titulo": "Bazar Punto Medio en Macroplaza (2ª edición)",
-   "lugar": "Macroplaza San Luis",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "bazar",
-   "url": "https://www.instagram.com/p/DgGPq8tz8-9/"
   },
   {
    "id": "2026-12-13-carrera-paso-rosa-2026",
@@ -1833,8 +1791,22 @@
    "lugar": "San Luis Shopping",
    "precio": "sin precio publicado",
    "gratis": false,
-   "categoria": "familia",
+   "categoria": "otro",
    "url": "https://sanluisshopping.com/eventos/cuenta-cuentos-navideno/"
+  },
+  {
+   "id": "2026-12-13-los-tarolas-clown-show",
+   "fecha": "2026-12-13",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "hora_fin": null,
+   "nota_horario": "20:00",
+   "titulo": "Los Tarolas Clown Show",
+   "lugar": "Circo de las Amazonas, Estacionamiento Soriana Hiper Tangamanga",
+   "precio": "Desde $100",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://www.sanluisway.com/events"
   },
   {
    "categoria": "música",
@@ -1851,20 +1823,6 @@
    "url": "https://boletohub.com/explorar"
   },
   {
-   "id": "2026-12-13-los-tarolas-clown-show",
-   "fecha": "2026-12-13",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "hora_fin": null,
-   "nota_horario": "20:00",
-   "titulo": "Los Tarolas Clown Show",
-   "lugar": "Circo de las Amazonas, Estacionamiento Soriana Hiper Tangamanga",
-   "precio": "Desde $100",
-   "gratis": false,
-   "categoria": "familia",
-   "url": "https://www.sanluisway.com/events"
-  },
-  {
    "id": "2026-12-13-drift-christmas-day-edition",
    "fecha": "2026-12-13",
    "fecha_fin": null,
@@ -1877,6 +1835,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://elheraldoslp.com.mx/new/2026/12/04/presentan-el-drift-christmas-day-edition/"
+  },
+  {
+   "id": "2026-12-13-expo-fabricantes-2026",
+   "fecha": "2026-12-13",
+   "fecha_fin": null,
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "sin hora publicada",
+   "titulo": "Expo Fabricantes 2026",
+   "lugar": "Salón Chicago's, San Luis Potosí",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://www.facebook.com/reel/1740745250743445/"
   },
   {
    "id": "2026-12-13-sueno-de-navidad-tres-60-teatro-musical",
@@ -1935,6 +1907,20 @@
    "url": "https://cultivarte.mx/la-villa-navidena-llega-al-museo-francisco-cossio/"
   },
   {
+   "id": "2026-12-17-villa-navidena-en-el-museo-leonora-carrington",
+   "fecha": "2026-12-17",
+   "fecha_fin": "2026-12-20",
+   "hora": "16:00",
+   "hora_fin": "22:00",
+   "nota_horario": "del 17 al 20 dic, 16:00–22:00",
+   "titulo": "Villa Navideña en el Museo Leonora Carrington",
+   "lugar": "Museo Leonora Carrington",
+   "precio": "$120",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://cultura.slp.gob.mx/noticias/2026/12/1/secult-invita-a-disfrutar-de-la-villa-navide%C3%B1a-en-el-museo-leonora-carrington/"
+  },
+  {
    "id": "2026-12-17-gran-posada-navidena-2026-sonora-dinamita-de-lucho-argain",
    "fecha": "2026-12-17",
    "fecha_fin": null,
@@ -1973,7 +1959,7 @@
    "lugar": "Museo del Ferrocarril Jesús García Corona",
    "precio": "$40 adultos, $30 menores",
    "gratis": false,
-   "categoria": "familia",
+   "categoria": "otro",
    "url": "https://acontecersanluis.wordpress.com/2026/12/08/museo-del-ferrocarril-presenta-talleres-decembrinos/"
   },
   {
@@ -2005,18 +1991,18 @@
    "url": "https://www.rallytakesthetrain.com/christmas-events/candlelight-clasicos-de-navidad-san-luis-potosi-mx"
   },
   {
-   "id": "2026-12-17-villa-navidena-en-el-museo-leonora-carrington",
-   "fecha": "2026-12-17",
-   "fecha_fin": "2026-12-20",
-   "hora": "16:00",
-   "hora_fin": "22:00",
-   "nota_horario": "del 17 al 20 dic, 16:00–22:00",
-   "titulo": "Villa Navideña en el Museo Leonora Carrington",
-   "lugar": "Museo Leonora Carrington",
-   "precio": "$120",
+   "id": "2026-12-18-sueno-triangular",
+   "fecha": "2026-12-18",
+   "fecha_fin": "2027-02-14",
+   "hora": "12:00",
+   "hora_fin": null,
+   "nota_horario": "del 18 dic al 14 feb 2027, 12:00",
+   "titulo": "SUEÑO TRIANGULAR",
+   "lugar": "Antiguo Edificio Municipal de San Luis Potosí, Jardín Hidalgo, Sala de Cronistas Palacio Municipal",
+   "precio": "sin precio publicado",
    "gratis": false,
    "categoria": "otro",
-   "url": "https://cultura.slp.gob.mx/noticias/2026/12/1/secult-invita-a-disfrutar-de-la-villa-navide%C3%B1a-en-el-museo-leonora-carrington/"
+   "url": "https://www.eventbrite.com/e/sueno-triangular-tickets-2006360009799"
   },
   {
    "id": "2026-12-18-concierto-sinfonico-navideno-con-la-orquesta-asociacion-musica-para-la-vida",
@@ -2150,13 +2136,13 @@
    "fecha_fin": null,
    "hora": "20:00",
    "hora_fin": null,
-   "nota_horario": "",
+   "nota_horario": "20:00",
    "titulo": "Los Mesmos Clown Show en Circo de las Amazonas",
    "lugar": "Circo de las Amazonas",
-   "precio": "desde $300",
+   "precio": "Palco $700, Luneta $450, Grada $300 MXN + cargos en AREMA",
    "gratis": false,
    "categoria": "otro",
-   "url": "https://www.sanluisway.com/es/events/all"
+   "url": "https://ruta57.mx/san-luis-potosi/alita-y-menike-y-los-mesmos-show-llegan-al-circo-de-las-amazonas-en-san-luis-potosi-fechas-horarios-y-costos/"
   },
   {
    "id": "2026-12-19-posadrag-la-gagis",
@@ -2171,6 +2157,20 @@
    "gratis": true,
    "categoria": "música",
    "url": "https://www.facebook.com/100064911391057/posts/pfbid02PHqX3DgdBtcPoCM6r7cQxHGqdbKR2NXpnpYDUBqNJ8KPgNz9u6cz2ni9CLqeWc1nl/"
+  },
+  {
+   "id": "2026-12-19-folk-and-love-encuentro-de-musica-folk-de-fin-de-ano",
+   "fecha": "2026-12-19",
+   "fecha_fin": null,
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "sin hora publicada",
+   "titulo": "Folk and Love – Encuentro de música folk de fin de año",
+   "lugar": "NO-LUGAR, Barrio de San Miguelito",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "música",
+   "url": "https://www.sanluisway.com/es/events/music"
   },
   {
    "id": "2026-12-20-segunda-carrera-atletica-policial-2026",
@@ -2211,7 +2211,7 @@
    "lugar": "Plaza de Armas",
    "precio": "sin precio publicado",
    "gratis": false,
-   "categoria": "familia",
+   "categoria": "otro",
    "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
@@ -2239,8 +2239,22 @@
    "lugar": "Varios puntos de la ciudad",
    "precio": "sin precio publicado",
    "gratis": false,
-   "categoria": "familia",
+   "categoria": "otro",
    "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+  },
+  {
+   "id": "2026-12-23-la-posada-sonidera-con-tamara",
+   "fecha": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "hora_fin": null,
+   "nota_horario": "19:00",
+   "titulo": "‘La Posada Sonidera’ con TAMARA",
+   "lugar": "Museo Federico Silva Escultura Contemporánea, Álvaro Obregón 80",
+   "precio": "Entrada gratuita",
+   "gratis": true,
+   "categoria": "música",
+   "url": "https://www.sanluisway.com/es/events/music"
   },
   {
    "id": "2026-12-24-navidad-en-hilton",
@@ -2295,7 +2309,7 @@
    "lugar": "Plaza del Carmen",
    "precio": "sin precio publicado",
    "gratis": false,
-   "categoria": "familia",
+   "categoria": "otro",
    "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
