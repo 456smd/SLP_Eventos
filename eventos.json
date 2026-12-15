@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-12-15T15:47:46-06:00",
+  "actualizado": "2026-12-15T15:51:07-06:00",
   "eventos": [
     {
       "id": "2026-09-24-ruta-5rs",
@@ -1081,6 +1081,20 @@
       "url": "https://cultura.slp.gob.mx/eventos/"
     },
     {
+      "id": "2026-12-13-espectaculo-navideno-zerendipia",
+      "fecha": "2026-12-13",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Espectáculo Navideño Zerendipia",
+      "lugar": "Plaza del Carmen",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+    },
+    {
       "id": "2026-12-13-los-tarolas-clown-show",
       "fecha": "2026-12-13",
       "fecha_fin": null,
@@ -1107,20 +1121,6 @@
       "precio": "Desde $250 (General $250–$770 Zona Fan)",
       "titulo": "Tributo a Creedence Clearwater Revival",
       "url": "https://elaplauso.com/evento/ch-2v2x"
-    },
-    {
-      "id": "2026-12-13-espectaculo-navideno-zerendipia",
-      "fecha": "2026-12-13",
-      "fecha_fin": null,
-      "hora": "20:00",
-      "hora_fin": null,
-      "nota_horario": "20:00",
-      "titulo": "Espectáculo Navideño Zerendipia",
-      "lugar": "Plaza del Carmen",
-      "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "otro",
-      "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
     },
     {
       "id": "2026-12-13-drift-christmas-day-edition",
@@ -1193,6 +1193,20 @@
       "url": "https://www.facebook.com/SLPMunicipio/posts/pfbid0B2SiMVsy4UjZkd64EWnDJ4uVJGwtK5beNUBKY8fMfZf4Uu1i1P38rv38JxAUEoR3l"
     },
     {
+      "id": "2026-12-15-repertorio-navideno-academia-meine-musik",
+      "fecha": "2026-12-15",
+      "fecha_fin": null,
+      "hora": "19:00",
+      "hora_fin": null,
+      "nota_horario": "19:00",
+      "titulo": "Repertorio de piezas navideñas y canciones populares — Academia Meine Musik",
+      "lugar": "Museo Federico Silva Escultura Contemporánea, Álvaro Obregón 80",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "música",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
+    },
+    {
       "id": "2026-12-16-la-ciencia-en-el-bar-angel-blanco",
       "fecha": "2026-12-16",
       "fecha_fin": null,
@@ -1249,6 +1263,20 @@
       "url": "https://www.tomaticket.com/es-mx/bilhete-candlelight-tributo-a-queen-san-luis-potosi"
     },
     {
+      "id": "2026-12-17-concierto-bendito-diciembre",
+      "fecha": "2026-12-17",
+      "fecha_fin": null,
+      "hora": "19:00",
+      "hora_fin": null,
+      "nota_horario": "19:00",
+      "titulo": "Concierto Bendito diciembre — Colectivo Cal y Canto",
+      "lugar": "Museo Federico Silva Escultura Contemporánea, Álvaro Obregón 80",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "música",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
+    },
+    {
       "id": "2026-12-17-proyeccion-el-expreso-polar",
       "fecha": "2026-12-17",
       "fecha_fin": null,
@@ -1291,6 +1319,20 @@
       "url": "https://www.rallytakesthetrain.com/christmas-events/candlelight-clasicos-de-navidad-san-luis-potosi-mx"
     },
     {
+      "id": "2026-12-17-villa-navidena-en-el-ceart",
+      "fecha": "2026-12-17",
+      "fecha_fin": "2026-12-20",
+      "hora": "16:00",
+      "hora_fin": null,
+      "nota_horario": "del 17 al 20 dic; jue y vie 16:00–22:00, sáb y dom 12:00–22:00",
+      "titulo": "Villa Navideña en el CEART",
+      "lugar": "Museo Leonora Carrington, CEART San Luis",
+      "precio": "Boletos en taquilla",
+      "gratis": false,
+      "categoria": "festival",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
+    },
+    {
       "id": "2026-12-17-villa-navidena-en-el-museo-leonora-carrington",
       "fecha": "2026-12-17",
       "fecha_fin": "2026-12-20",
@@ -1331,6 +1373,20 @@
       "gratis": false,
       "categoria": "música",
       "url": "https://www.eventbrite.com/d/mexico--soledad-de-graciano-s%C3%A1nchez/eventos-san-luis-potos%C3%AD/"
+    },
+    {
+      "id": "2026-12-18-viernes-corales-concierto-navideno",
+      "fecha": "2026-12-18",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "Viernes corales. Concierto navideño",
+      "lugar": "Museo Federico Silva Escultura Contemporánea, Álvaro Obregón 80",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "música",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
       "id": "2026-12-18-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-tlaxcala",
@@ -1417,6 +1473,20 @@
       "id": "2026-12-19-una-navidad-electronica-expreso-a-la-musica-electronica-festival-3"
     },
     {
+      "id": "2026-12-19-art-and-wine-yanel-villarreal",
+      "fecha": "2026-12-19",
+      "fecha_fin": null,
+      "hora": "16:00",
+      "hora_fin": null,
+      "nota_horario": "16:00",
+      "titulo": "ART & WINE con Yanel Villarreal — Sueños de invierno",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "$250",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
+    },
+    {
       "id": "2026-12-19-navidad-con-alma-bazar-holistico-artesanal-y-de-bienestar",
       "fecha": "2026-12-19",
       "fecha_fin": null,
@@ -1429,6 +1499,20 @@
       "gratis": true,
       "categoria": "bazar",
       "url": "https://www.facebook.com/groups/870976355088470/permalink/1686481673537930/"
+    },
+    {
+      "id": "2026-12-19-recorrido-guiado-museo-francisco-cossio",
+      "fecha": "2026-12-19",
+      "fecha_fin": null,
+      "hora": "16:00",
+      "hora_fin": null,
+      "nota_horario": "16:00",
+      "titulo": "Recorrido guiado: Museo Francisco Cossío, un viaje a través del tiempo",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "Gratuito con boleto de entrada al museo",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
       "id": "2026-12-19-navidad-en-el-aire",
@@ -1473,6 +1557,20 @@
       "url": "https://ogarrio.com/2026/12/10/acompananos-y-vive-la-magia-de-la-navidad-al-ritmo-de-la-musica-2/"
     },
     {
+      "id": "2026-12-19-la-posada-marinera-un-leon-marinero",
+      "fecha": "2026-12-19",
+      "fecha_fin": null,
+      "hora": "20:00",
+      "hora_fin": null,
+      "nota_horario": "20:00",
+      "titulo": "La Posada Marinera — Un León Marinero",
+      "lugar": "Patio Carranza, Venustiano Carranza 1445, Col. Tequisquiapan",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.instagram.com/p/DgtOJwklqqb/"
+    },
+    {
       "id": "2026-12-19-los-mesmos-clown-show-en-circo-de-las-amazonas",
       "fecha": "2026-12-19",
       "fecha_fin": null,
@@ -1501,20 +1599,6 @@
       "url": "https://www.facebook.com/100064911391057/posts/pfbid02PHqX3DgdBtcPoCM6r7cQxHGqdbKR2NXpnpYDUBqNJ8KPgNz9u6cz2ni9CLqeWc1nl/"
     },
     {
-      "id": "2026-12-19-la-posada-marinera-un-leon-marinero",
-      "fecha": "2026-12-19",
-      "fecha_fin": null,
-      "hora": "20:00",
-      "hora_fin": null,
-      "nota_horario": "20:00",
-      "titulo": "La Posada Marinera — Un León Marinero",
-      "lugar": "Patio Carranza, Venustiano Carranza 1445, Col. Tequisquiapan",
-      "precio": "sin precio publicado",
-      "gratis": false,
-      "categoria": "música",
-      "url": "https://www.instagram.com/p/DgtOJwklqqb/"
-    },
-    {
       "id": "2026-12-19-torneo-rich-vagos-slp",
       "fecha": "2026-12-19",
       "fecha_fin": null,
@@ -1527,6 +1611,20 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://www.instagram.com/p/Dg0bz2HpVx6/"
+    },
+    {
+      "id": "2026-12-19-mercadito-pop-geek",
+      "fecha": "2026-12-19",
+      "fecha_fin": "2026-12-20",
+      "hora": "10:00",
+      "hora_fin": null,
+      "nota_horario": "10:00",
+      "titulo": "Mercadito POP GEEK!",
+      "lugar": "Museo del Ferrocarril Jesús García Corona",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "bazar",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
       "id": "2026-12-20-segunda-carrera-atletica-policial-2026",
@@ -1653,6 +1751,20 @@
       "gratis": true,
       "categoria": "otro",
       "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/navidad-en-familia-planes-imperdibles-para-disfrutar-el-25-de-diciembre-en-san-luis-potosi/"
+    },
+    {
+      "id": "2026-12-26-sabado-de-puertas-abiertas-museo-federico-silva",
+      "fecha": "2026-12-26",
+      "fecha_fin": null,
+      "hora": "11:00",
+      "hora_fin": "18:00",
+      "nota_horario": "11:00–18:00",
+      "titulo": "Sábado de puertas abiertas",
+      "lugar": "Museo Federico Silva Escultura Contemporánea, Álvaro Obregón 80",
+      "precio": "Entrada libre",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
       "id": "2026-12-26-gran-baile-de-fin-de-ano-en-hotel-maria-dolores",
