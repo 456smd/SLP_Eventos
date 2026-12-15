@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-14T07:17:12-06:00",
+ "actualizado": "2026-12-15T07:17:20-06:00",
  "eventos": [
   {
    "id": "2026-09-24-ruta-5rs",
@@ -197,34 +197,6 @@
    "gratis": true,
    "categoria": "otro",
    "url": "https://www.sanluisway.com/es/events/christmas-2026"
-  },
-  {
-   "id": "2026-12-07-presentacion-del-libro-haciendome-el-destino-de-jose-refugio-martinez-mendoza",
-   "fecha": "2026-12-07",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "hora_fin": null,
-   "nota_horario": "19:30",
-   "titulo": "Presentación del libro «Haciéndome el destino» de José Refugio Martínez Mendoza",
-   "lugar": "Casa Museo Manuel José Othón",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://pulsoslp.com.mx/cultura/concierto-poetico-ofrendas-a-moloc-en-museo-federico-silva/2114803"
-  },
-  {
-   "categoria": "música",
-   "fecha": "2026-12-07",
-   "fecha_fin": null,
-   "gratis": false,
-   "hora": "21:00",
-   "hora_fin": "23:30",
-   "id": "2026-12-07-ricardo-arjona-lo-que-el-seco-no-dijo-tour",
-   "lugar": "Arena Potosí",
-   "nota_horario": "21:00–23:30",
-   "precio": "$545–$4,030",
-   "titulo": "Ricardo Arjona — Lo Que el Seco No Dijo Tour",
-   "url": "https://mgnoticias.mx/falta-poco-para-ricardo-arjona-en-san-luis-potosi/"
   },
   {
    "id": "2026-12-07-exposicion-liber-libros-historicos-en-honor-a-sor-juana",
