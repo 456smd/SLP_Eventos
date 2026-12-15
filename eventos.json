@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-12-15T15:41:05-06:00",
+  "actualizado": "2026-12-15T15:47:46-06:00",
   "eventos": [
     {
       "id": "2026-09-24-ruta-5rs",
@@ -784,7 +784,7 @@
       "nota_horario": "del 11 al 12 dic, 18:00–22:00",
       "precio": "Gratis",
       "titulo": "Fiestas Guadalupanas",
-      "url": "https://www.sanluisway.com/es/events/traditional/feast-of-the-virgin-of-guadalupe-2026-35713208"
+      "url": "https://elheraldoslp.com.mx/new/2026/12/09/preven-recibir-alrededor-de-200-mil-visitantes-en-las-celebraciones-guadalupanas/"
     },
     {
       "id": "2026-12-11-la-tiendita-bazarera",
@@ -1624,7 +1624,7 @@
       "precio": "Entrada gratuita",
       "gratis": true,
       "categoria": "música",
-      "url": "https://www.sanluisway.com/es/events/music"
+      "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
       "id": "2026-12-24-navidad-en-hilton",
@@ -1666,7 +1666,7 @@
       "precio": "desde $330",
       "gratis": false,
       "categoria": "música",
-      "url": "https://www.sanluisway.com/es/events/all"
+      "url": "https://escenariosnoticias.com.mx/los-angeles-negros-y-la-sonora-santanera-compartiran-escenario-en-san-luis-potosi/"
     },
     {
       "id": "2026-12-27-espectaculo-navideno-zerendipia",
