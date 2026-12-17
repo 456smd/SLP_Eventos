@@ -1,6 +1,6 @@
 {
   "ciudad": "San Luis Potosí",
-  "actualizado": "2026-12-15T15:51:07-06:00",
+  "actualizado": "2026-12-16T14:43:39-06:00",
   "eventos": [
     {
       "id": "2026-09-24-ruta-5rs",
@@ -225,62 +225,6 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://www.facebook.com/museonacionaldelamascara/posts/pfbid0VPzj4VLd8WsEvuQHQD8inzdHHWZAGxZzyiy3mzKFirYBFnSqGVz2c9JDZjKC2hBql"
-    },
-    {
-      "id": "2026-12-08-mega-posada-navidena-2026-sonora-tropicana",
-      "fecha": "2026-12-08",
-      "fecha_fin": null,
-      "hora": "17:00",
-      "hora_fin": null,
-      "nota_horario": "17:00",
-      "titulo": "Mega Posada Navideña 2026 (Sonora Tropicana)",
-      "lugar": "Valle del Sur 309, col. Juan Pablo",
-      "precio": "Gratis",
-      "gratis": true,
-      "categoria": "otro",
-      "url": "https://www.facebook.com/100063837005134/posts/pfbid0hrU34JTnjcFEHDhV8QbsLHzFEEkeZNRQ5RpwBxRLmptzA4TBVsvJcvJ1NVFmzkPl/"
-    },
-    {
-      "id": "2026-12-08-muestra-de-principios-de-la-danza-clasica-cierre-artes-escenicas-ceart",
-      "fecha": "2026-12-08",
-      "fecha_fin": null,
-      "hora": "18:30",
-      "hora_fin": null,
-      "nota_horario": "18:30",
-      "titulo": "Muestra de Principios de la Danza Clásica – Cierre Artes Escénicas CEART",
-      "lugar": "Sala 2 del Área de Danza, CEART",
-      "precio": "Entrada libre",
-      "gratis": true,
-      "categoria": "otro",
-      "url": "https://cultivarte.mx/ceart-invita-a-temporada-de-cierre-de-artes-escenicas-2026/"
-    },
-    {
-      "id": "2026-12-08-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-tequisquiapan",
-      "fecha": "2026-12-08",
-      "fecha_fin": null,
-      "hora": "19:30",
-      "hora_fin": null,
-      "nota_horario": "19:30",
-      "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí (Tequisquiapan)",
-      "lugar": "Parroquia de Nuestra Señora de los Remedios, barrio de Tequisquiapan",
-      "precio": "Gratis",
-      "gratis": true,
-      "categoria": "música",
-      "url": "https://codigosanluis.com/agenda-los-conciertos-navidenos-de-la-orquesta-sinfonica/"
-    },
-    {
-      "id": "2026-12-08-synthese-quartet-diciembre-sonoro",
-      "fecha": "2026-12-08",
-      "fecha_fin": null,
-      "hora": "19:30",
-      "hora_fin": null,
-      "nota_horario": "19:30",
-      "titulo": "Synthese Quartet (Diciembre Sonoro)",
-      "lugar": "El Atrio, Centro Cultural del Museo del Virreinato",
-      "precio": "Gratis",
-      "gratis": true,
-      "categoria": "música",
-      "url": "https://opslp.mx/diciembre-sonoro-ofrecera-conciertos-en-el-museo-del-virreinato/"
     },
     {
       "id": "2026-12-09-feria-de-empleo-y-vinculacion-laboral-edicion-diciembre-2026",
@@ -1207,6 +1151,20 @@
       "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
+      "id": "2026-12-16-cuentos-de-navidad-y-que-pinatones",
+      "fecha": "2026-12-16",
+      "fecha_fin": null,
+      "hora": "19:30",
+      "hora_fin": null,
+      "nota_horario": "19:30",
+      "titulo": "Cuentos de Navidad y Qué piñatones",
+      "lugar": "Plaza de los Fundadores",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://cultivarte.mx/disfruta-el-espectaculo-navideno-en-plaza-de-los-fundadores/"
+    },
+    {
       "id": "2026-12-16-la-ciencia-en-el-bar-angel-blanco",
       "fecha": "2026-12-16",
       "fecha_fin": null,
@@ -1235,6 +1193,20 @@
       "url": "https://cultivarte.mx/la-villa-navidena-llega-al-museo-francisco-cossio/"
     },
     {
+      "id": "2026-12-16-avengers-doomsday-en-cineteca-alameda",
+      "fecha": "2026-12-16",
+      "fecha_fin": "2026-12-23",
+      "hora": "12:00",
+      "hora_fin": null,
+      "nota_horario": "del 16 al 23 dic; funciones 12:00, 15:00, 18:00 y 21:00",
+      "titulo": "Avengers: Doomsday en Cineteca Alameda",
+      "lugar": "Cineteca Alameda",
+      "precio": "$40 general; $25 estudiantes e INAPAM",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://planoinformativo.com/1188294/cineteca-alameda-estrena-avengers-doomsday-a-la-medianoche"
+    },
+    {
       "id": "2026-12-17-gran-posada-navidena-2026-sonora-dinamita-de-lucho-argain",
       "fecha": "2026-12-17",
       "fecha_fin": null,
@@ -1247,6 +1219,20 @@
       "gratis": true,
       "categoria": "otro",
       "url": "https://www.facebook.com/SLPMunicipio/posts/pfbid0B2SiMVsy4UjZkd64EWnDJ4uVJGwtK5beNUBKY8fMfZf4Uu1i1P38rv38JxAUEoR3l"
+    },
+    {
+      "id": "2026-12-17-posada-navidena-municipal-en-colonia-dalias",
+      "fecha": "2026-12-17",
+      "fecha_fin": null,
+      "hora": "17:00",
+      "hora_fin": null,
+      "nota_horario": "17:00",
+      "titulo": "Posada navideña municipal en Colonia Dalias",
+      "lugar": "Colonia Dalias",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
     },
     {
       "id": "2026-12-17-candlelight-tributo-a-queen",
@@ -1288,21 +1274,21 @@
       "precio": "$40 adultos, $30 menores",
       "gratis": false,
       "categoria": "otro",
-      "url": "https://acontecersanluis.wordpress.com/2026/12/08/museo-del-ferrocarril-presenta-talleres-decembrinos/"
+      "url": "https://cultura.slp.gob.mx/eventos/2026/11/26/proyección-película-el-expreso-polar/"
     },
     {
-      "id": "2026-12-17-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-santiago",
+      "id": "2026-12-17-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-tlaxcala",
       "fecha": "2026-12-17",
       "fecha_fin": null,
       "hora": "20:30",
       "hora_fin": null,
       "nota_horario": "20:30",
-      "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí (Barrio de Santiago)",
-      "lugar": "Parroquia de Santiago Apóstol, barrio de Santiago",
+      "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí (Barrio de Tlaxcala)",
+      "lugar": "Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla, barrio de Tlaxcala",
       "precio": "Gratis",
       "gratis": true,
       "categoria": "música",
-      "url": "https://codigosanluis.com/agenda-los-conciertos-navidenos-de-la-orquesta-sinfonica/"
+      "url": "https://planoinformativo.com/1186768/villancicos-y-musica-sinfonica-llegan-a-barrios-potosinos"
     },
     {
       "id": "2026-12-17-candlelight-clasicos-de-navidad",
@@ -1317,6 +1303,20 @@
       "gratis": false,
       "categoria": "música",
       "url": "https://www.rallytakesthetrain.com/christmas-events/candlelight-clasicos-de-navidad-san-luis-potosi-mx"
+    },
+    {
+      "id": "2026-12-17-jesus-valay-show-posada",
+      "fecha": "2026-12-17",
+      "fecha_fin": null,
+      "hora": null,
+      "hora_fin": null,
+      "nota_horario": "sin hora publicada",
+      "titulo": "Jesús Valay: show/posada",
+      "lugar": "Nodo Salas de Ensayo",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://www.instagram.com/reel/Dg-1wNWzjTJ/"
     },
     {
       "id": "2026-12-17-villa-navidena-en-el-ceart",
@@ -1389,18 +1389,18 @@
       "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
-      "id": "2026-12-18-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-tlaxcala",
+      "id": "2026-12-18-concierto-navideno-de-la-orquesta-sinfonica-de-san-luis-potosi-barrio-de-santiago",
       "fecha": "2026-12-18",
       "fecha_fin": null,
       "hora": "20:30",
       "hora_fin": null,
       "nota_horario": "20:30",
-      "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí (Barrio de Tlaxcala)",
-      "lugar": "Parroquia de Nuestra Señora de la Asunción de Tlaxcalilla, barrio de Tlaxcala",
+      "titulo": "Concierto navideño de la Orquesta Sinfónica de San Luis Potosí (Barrio de Santiago)",
+      "lugar": "Parroquia de Santiago Apóstol, barrio de Santiago",
       "precio": "Gratis",
       "gratis": true,
       "categoria": "música",
-      "url": "https://codigosanluis.com/agenda-los-conciertos-navidenos-de-la-orquesta-sinfonica/"
+      "url": "https://planoinformativo.com/1186768/villancicos-y-musica-sinfonica-llegan-a-barrios-potosinos"
     },
     {
       "id": "2026-12-18-sueno-triangular",
@@ -1411,8 +1411,8 @@
       "nota_horario": "del 18 dic al 14 feb 2027, 12:00",
       "titulo": "SUEÑO TRIANGULAR",
       "lugar": "Antiguo Edificio Municipal de San Luis Potosí, Jardín Hidalgo, Sala de Cronistas Palacio Municipal",
-      "precio": "sin precio publicado",
-      "gratis": false,
+      "precio": "Gratis",
+      "gratis": true,
       "categoria": "otro",
       "url": "https://www.eventbrite.com/e/sueno-triangular-tickets-2006360009799"
     },
@@ -1443,6 +1443,20 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://cultura.slp.gob.mx/eventos/2026/11/27/moriras-en-despoblado-novela-histórica/"
+    },
+    {
+      "id": "2026-12-19-ciclo-navideno-de-cine-el-grinch",
+      "fecha": "2026-12-19",
+      "fecha_fin": null,
+      "hora": "13:00",
+      "hora_fin": null,
+      "nota_horario": "13:00",
+      "titulo": "Ciclo navideño de cine: El Grinch",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "$20, entrada a la Villa Navideña",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://cultivarte.mx/disfruta-un-ciclo-navideno-en-el-francisco-cossio/"
     },
     {
       "id": "2026-12-19-christmas-market-bazar-navideno-ikigai-sushi-bubble-tea",
@@ -1627,6 +1641,20 @@
       "url": "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/diciembre_2026.pdf"
     },
     {
+      "id": "2026-12-19-trenecito-navideno-parque-tangamanga-i",
+      "fecha": "2026-12-19",
+      "fecha_fin": "2026-12-27",
+      "hora": "12:00",
+      "hora_fin": "17:00",
+      "nota_horario": "del 19 al 27 dic, sáb y dom 12:00–17:00",
+      "titulo": "Trenecito Navideño Parque Tangamanga I",
+      "lugar": "Parque Tangamanga I, Glorieta Uno",
+      "precio": "Gratis",
+      "gratis": true,
+      "categoria": "otro",
+      "url": "https://elheraldoslp.com.mx/new/2026/12/15/parque-tangamanga-i-ofrece-recorridos-gratuitos-en-el-tren-navideno/"
+    },
+    {
       "id": "2026-12-20-segunda-carrera-atletica-policial-2026",
       "fecha": "2026-12-20",
       "fecha_fin": null,
@@ -1655,6 +1683,34 @@
       "url": "https://www.instagram.com/p/Dg02IZ6o1ye/"
     },
     {
+      "id": "2026-12-20-ciclo-navideno-de-cine-the-nightmare-before-christmas",
+      "fecha": "2026-12-20",
+      "fecha_fin": null,
+      "hora": "11:00",
+      "hora_fin": null,
+      "nota_horario": "11:00",
+      "titulo": "Ciclo navideño de cine: The Nightmare Before Christmas",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "$20, entrada a la Villa Navideña",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://cultivarte.mx/disfruta-un-ciclo-navideno-en-el-francisco-cossio/"
+    },
+    {
+      "id": "2026-12-20-concierto-navidad-en-el-mundo-cuarteto-vocal-tlaxochihuiliztli",
+      "fecha": "2026-12-20",
+      "fecha_fin": null,
+      "hora": "12:00",
+      "hora_fin": null,
+      "nota_horario": "12:00",
+      "titulo": "Concierto Navidad en el mundo — Cuarteto Vocal Tlaxochihuiliztli",
+      "lugar": "Capilla Doméstica, Museo del Virreinato",
+      "precio": "sin precio publicado",
+      "gratis": false,
+      "categoria": "música",
+      "url": "https://cultivarte.mx/el-cuarteto-vocal-tlaxochihuiliztli-se-presentara-en-el-museo-del-virreinato/"
+    },
+    {
       "id": "2026-12-20-santa-carrera-2026",
       "fecha": "2026-12-20",
       "fecha_fin": null,
@@ -1681,6 +1737,20 @@
       "gratis": false,
       "categoria": "otro",
       "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+    },
+    {
+      "id": "2026-12-22-ciclo-navideno-de-cine-mi-pobre-angelito",
+      "fecha": "2026-12-22",
+      "fecha_fin": null,
+      "hora": "17:00",
+      "hora_fin": null,
+      "nota_horario": "17:00",
+      "titulo": "Ciclo navideño de cine: Mi pobre angelito",
+      "lugar": "Museo Francisco Cossío",
+      "precio": "$20, entrada a la Villa Navideña",
+      "gratis": false,
+      "categoria": "otro",
+      "url": "https://cultivarte.mx/disfruta-un-ciclo-navideno-en-el-francisco-cossio/"
     },
     {
       "id": "2026-12-22-bohemia-navidena-con-fernando-de-la-mora",
