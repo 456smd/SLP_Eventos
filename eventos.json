@@ -1,6 +1,6 @@
 {
  "ciudad": "San Luis Potosí",
- "actualizado": "2026-12-19T07:19:27-06:00",
+ "actualizado": "2026-12-20T07:18:17-06:00",
  "eventos": [
   {
    "id": "2026-09-22-espacio-la-nueva-frontera",
@@ -103,13 +103,13 @@
   {
    "categoria": "otro",
    "fecha": "2026-11-27",
-   "fecha_fin": "2027-01-31",
+   "fecha_fin": "2027-02-08",
    "gratis": false,
    "hora": "10:00",
    "hora_fin": null,
    "id": "2026-11-27-daisies-emilies-and-lilies-exposicion-de-azucena-german",
    "lugar": "Centro de las Artes de San Luis Potosí (CEART)",
-   "nota_horario": "del 27 nov al 31 ene, 10:00–19:00; miércoles entrada gratuita",
+   "nota_horario": "del 27 nov al 8 feb, 10:00–19:00; miércoles entrada gratuita",
    "precio": "$80 (miércoles entrada gratuita)",
    "titulo": "DAISIES, EMILIES AND LILIES — exposición de Azucena Germán",
    "url": "https://cultura.slp.gob.mx/eventos/2026/11/18/daisies-emilies-and-lilies/"
@@ -356,29 +356,15 @@
    "id": "2026-12-10-biofilia-entre-sombras",
    "fecha": "2026-12-10",
    "fecha_fin": "2027-01-09",
-   "hora": null,
-   "hora_fin": null,
-   "nota_horario": "del 10 dic a la segunda quincena de ene, sin hora publicada",
+   "hora": "10:00",
+   "hora_fin": "17:00",
+   "nota_horario": "hasta la segunda quincena de ene, 10:00–17:00; cerrado 25 dic y 1 ene",
    "titulo": "Biofilia entre sombras — exposición de Nancy Limón",
    "lugar": "Galería 1 del Centro de Difusión Cultural del IPBA Raúl Gamboa",
    "precio": "Entrada libre",
    "gratis": true,
    "categoria": "otro",
-   "url": "https://planoinformativo.com/1187545/biofilia-entre-sombras-exposicion-de-nancy-limon-en-difusion-cultural"
-  },
-  {
-   "categoria": "otro",
-   "fecha": "2026-12-11",
-   "fecha_fin": "2026-12-12",
-   "gratis": true,
-   "hora": "18:00",
-   "hora_fin": "22:00",
-   "id": "2026-12-11-fiestas-guadalupanas",
-   "lugar": "Santuario de Guadalupe y Calzada de Guadalupe",
-   "nota_horario": "del 11 al 12 dic, 18:00–22:00",
-   "precio": "Gratis",
-   "titulo": "Fiestas Guadalupanas",
-   "url": "https://elheraldoslp.com.mx/new/2026/12/09/preven-recibir-alrededor-de-200-mil-visitantes-en-las-celebraciones-guadalupanas/"
+   "url": "https://institutopotosinodebellasartes.com/esta-temporada-decembrina-visita-el-cdc-y-disfruta-de-grandes-exposiciones-con-entrada-totalmente-libre/"
   },
   {
    "id": "2026-12-11-la-tiendita-bazarera",
@@ -393,118 +379,6 @@
    "gratis": false,
    "categoria": "bazar",
    "url": "https://www.facebook.com/reel/2223333455224660/"
-  },
-  {
-   "id": "2026-12-12-carrera-rosa-guadalupana",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "08:00",
-   "hora_fin": null,
-   "nota_horario": "08:00",
-   "titulo": "Carrera Rosa Guadalupana",
-   "lugar": "Iglesia del Saucito – Santuario de Guadalupe",
-   "precio": "$300",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://pulsoslp.com.mx/meta/presentan-la-peregrinacion-deportiva-rosa-guadalupana/2110985"
-  },
-  {
-   "id": "2026-12-12-peregrinacion-deportiva-rosa-guadalupana-2026",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "08:00",
-   "hora_fin": null,
-   "nota_horario": "08:00",
-   "titulo": "Peregrinación Deportiva Rosa Guadalupana 2026",
-   "lugar": "Templo del Saucito – Santuario de Guadalupe",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://sanluis.eluniversal.com.mx/estado/la-fe-toma-las-calles-de-slp-esperan-300-peregrinaciones-en-el-santuario-de-guadalupe/?outputType=amp"
-  },
-  {
-   "id": "2026-12-12-peregrinacion-sonidera-san-luis-potosi",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "15:00",
-   "hora_fin": null,
-   "nota_horario": "15:00",
-   "titulo": "Peregrinación Sonidera San Luis Potosí",
-   "lugar": "Santuario de Guadalupe",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "otro",
-   "url": "https://www.instagram.com/reel/Df4zmkuRtgu/"
-  },
-  {
-   "categoria": "música",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "gratis": false,
-   "hora": "20:00",
-   "hora_fin": null,
-   "id": "2026-12-12-carlos-cuevas-el-rey-del-bolero",
-   "lugar": "Cineteca Alameda",
-   "nota_horario": "20:00",
-   "precio": "$550–$850",
-   "titulo": "Carlos Cuevas — El Rey del Bolero",
-   "url": "https://sanluis.eluniversal.com.mx/mas-de-san-luis/estos-son-los-artistas-que-se-presentaran-en-san-luis-potosi-en-noviembre-y-diciembre/?outputType=amp"
-  },
-  {
-   "id": "2026-12-12-original-juan-reflejos-tour",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "hora_fin": null,
-   "nota_horario": "20:00",
-   "titulo": "Original Juan — Reflejos Tour",
-   "lugar": "Estación Wadley",
-   "precio": "desde $300",
-   "gratis": false,
-   "categoria": "música",
-   "url": "https://www.viagogo.com.mx/Boletos-Conciertos/Otros-Conciertos/Lara-Campos-Boletos/E-162071965?backUrl=/Boletos-Conciertos/Otros-Conciertos/Lara-Campos-Boletos&lg=-100.9855409&lt=22.1564699&quantity=2&rows&sections&ticketClasses"
-  },
-  {
-   "id": "2026-12-12-zaro-en-san-luis-potosi",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "hora_fin": null,
-   "nota_horario": "20:00",
-   "titulo": "ZARO en San Luis Potosí",
-   "lugar": "TOXIC CLUB",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "música",
-   "url": "https://www.planomato.com/es/san-luis-potosi/p/concierto-zaro-toxic-club-san-luis-potosi"
-  },
-  {
-   "id": "2026-12-12-aquihayaquihay",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "hora_fin": null,
-   "nota_horario": "21:00",
-   "titulo": "AQUIHAYAQUIHAY",
-   "lugar": "Foro Paruno",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "música",
-   "url": "https://www.bandsintown.com/es/c/san-luis-potosi-mexico"
-  },
-  {
-   "id": "2026-12-12-ceci-torres-dj-set",
-   "fecha": "2026-12-12",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "hora_fin": null,
-   "nota_horario": "21:00",
-   "titulo": "Ceci Torres — DJ Set",
-   "lugar": "Aura, Francisco I Madero 466, Zona Centro",
-   "precio": "sin precio publicado",
-   "gratis": false,
-   "categoria": "música",
-   "url": "https://www.instagram.com/p/DgBW1A4IuCI/"
   },
   {
    "id": "2026-12-12-ecom-expocomic-san-luis-potosi-2026",
@@ -1350,15 +1224,15 @@
    "id": "2026-12-19-la-danza-de-terpsicore",
    "fecha": "2026-12-19",
    "fecha_fin": "2027-01-09",
-   "hora": null,
-   "hora_fin": null,
-   "nota_horario": "hasta la segunda quincena de ene, sin hora publicada",
+   "hora": "10:00",
+   "hora_fin": "17:00",
+   "nota_horario": "hasta la segunda quincena de ene, 10:00–17:00; cerrado 25 dic y 1 ene",
    "titulo": "La danza de Terpsícore — exposición de Fernanda Pájaro",
    "lugar": "Centro de Difusión Cultural del IPBA Raúl Gamboa",
    "precio": "Entrada libre",
    "gratis": true,
    "categoria": "otro",
-   "url": "https://planoinformativo.com/1188293/inauguran-la-danza-de-terpsicore-en-centro-de-difusion-cultural-del-ipba"
+   "url": "https://institutopotosinodebellasartes.com/esta-temporada-decembrina-visita-el-cdc-y-disfruta-de-grandes-exposiciones-con-entrada-totalmente-libre/"
   },
   {
    "id": "2026-12-20-segunda-carrera-atletica-policial-2026",
@@ -1459,6 +1333,20 @@
    "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
   },
   {
+   "id": "2026-12-21-taller-dulce-navidad",
+   "fecha": "2026-12-21",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "hora_fin": null,
+   "nota_horario": "17:00",
+   "titulo": "Taller «Dulce Navidad» — decoración de galletas navideñas",
+   "lugar": "Museo Francisco Cossío",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://planoinformativo.com/1188829/fin-de-semana-lleno-de-magia-navidena-y-cultura-en-slp"
+  },
+  {
    "id": "2026-12-22-ciclo-navideno-de-cine-mi-pobre-angelito",
    "fecha": "2026-12-22",
    "fecha_fin": null,
@@ -1485,6 +1373,20 @@
    "gratis": true,
    "categoria": "música",
    "url": "https://sitio.sanluis.gob.mx/Posadas2026/"
+  },
+  {
+   "id": "2026-12-22-mercadito-encuentro-potosino",
+   "fecha": "2026-12-22",
+   "fecha_fin": "2026-12-24",
+   "hora": "09:00",
+   "hora_fin": "15:00",
+   "nota_horario": "del 22 al 24 dic, 09:00–15:00",
+   "titulo": "Mercadito Encuentro Potosino",
+   "lugar": "Parque Tangamanga I, a un costado del Planetario",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "bazar",
+   "url": "https://potosinoticias.com/2026/12/05/video-mercadito-encuentro-potosino-ofrece-opciones-de-regalos-ropa-accesorios-y-gastronomia-en-tangamanga-i/"
   },
   {
    "id": "2026-12-23-caravana-navidena",
@@ -1527,6 +1429,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://www.glotels.com/MX/San-Luis-Potos%C3%AD/519444764596483/Hilton-San-Luis-Potos%C3%AD"
+  },
+  {
+   "id": "2026-12-25-funcion-de-lucha-libre-de-navidad-y-galardones-de-plata",
+   "fecha": "2026-12-25",
+   "fecha_fin": null,
+   "hora": null,
+   "hora_fin": null,
+   "nota_horario": "sin hora publicada",
+   "titulo": "Función de lucha libre de Navidad y Galardones de Plata 2026",
+   "lugar": "Arena Rayos de Plata",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://oem.com.mx/elsoldesanluis/deportes/arena-rayos-de-plata-celebrara-navidad-con-funcion-de-lucha-libre-y-galardones-de-plata-2026-33557091"
   },
   {
    "id": "2026-12-25-fiesta-de-luz-edicion-invierno",
@@ -1709,6 +1625,20 @@
    "gratis": false,
    "categoria": "otro",
    "url": "https://cultura.slp.gob.mx/eventos/2026/12/16/taller-para-ni%C3%B1os-y-ni%C3%B1as/"
+  },
+  {
+   "id": "2027-01-09-the-monster-ball-tour-part-ii",
+   "fecha": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "hora_fin": null,
+   "nota_horario": "12:00",
+   "titulo": "The Monster Ball Tour Part II",
+   "lugar": "Arena Potosí",
+   "precio": "sin precio publicado",
+   "gratis": false,
+   "categoria": "otro",
+   "url": "https://ruta57.mx/san-luis-potosi/enero-2027-en-san-luis-potosi-del-rock-y-la-cumbia-a-la-cultura-familiar-sobre-la-carretera-57/"
   },
   {
    "id": "2027-01-09-atletico-de-san-luis-vs-pumas",
